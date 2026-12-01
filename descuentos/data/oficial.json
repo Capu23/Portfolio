@@ -1,21 +1,21 @@
 {
- "generado": "2026-11-23T22:34:04.331Z",
+ "generado": "2026-12-01T00:00:36.516Z",
  "fuentes": {
   "cencosud": {
    "ok": true,
-   "n": 18
+   "n": 16
   },
   "carrefour": {
    "ok": true,
-   "n": 31
+   "n": 0
   },
   "dia": {
    "ok": true,
-   "n": 16
+   "n": 13
   },
   "cotoVigentes": {
    "ok": true,
-   "n": 35
+   "n": 65
   },
   "coto": {
    "ok": true,
@@ -23,38 +23,6 @@
   }
  },
  "promos": [
-  {
-   "fuente": "cencosud",
-   "super": [
-    "disco"
-   ],
-   "titulo": "MODO 20.00%",
-   "bancos": [
-    "MODO"
-   ],
-   "pct": 20,
-   "dias": [
-    5,
-    6
-   ],
-   "medios": [
-    "Crédito",
-    "Débito",
-    "Billetera Virtual"
-   ],
-   "tope": {
-    "m": 25000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-06-01",
-    "hasta": "2026-11-30"
-   },
-   "online": null,
-   "texto": "Hacé tus compras los días Viernes y Sábados, del 01/06/2026 al 30/11/2026 y podes programar o el envío o retirar tu pedido el día que quieras. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. El tope de reintegro es único y compartido con canal de venta, por lo que las compras efectuadas por cualquier modalidad acumularán para el mismo límite máximo de beneficio mensual. Promoción válida en la República Argentina los días viernes y sábados, del 01/06/2026 al 30/11/2026 inclusive, para compras realizadas en comercios adheridos participantes, tanto en modalidad presencial como online. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. La promoción aplica exclusivamente a usuarios titulares de una cuenta bancaria en la entidad emisora de la tarjeta utilizada para efectuar el pago. Los usuarios que operen a través de la aplicación MODO deberán tener asociada la cuenta bancaria correspondiente. El tope de r",
-   "url": "https://www.jumbo.com.ar/descuentos-del-dia"
-  },
   {
    "fuente": "cencosud",
    "super": [
@@ -328,35 +296,6 @@
   {
    "fuente": "cencosud",
    "super": [
-    "vea"
-   ],
-   "titulo": "MODO 20.00%",
-   "bancos": [
-    "MODO"
-   ],
-   "pct": 20,
-   "dias": [
-    5
-   ],
-   "medios": [
-    "Débito"
-   ],
-   "tope": {
-    "m": 25000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-07-01",
-    "hasta": "2026-11-30"
-   },
-   "online": null,
-   "texto": "Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. El tope de reintegro es único y compartido con canal de venta, por lo que las compras efectuadas por cualquier modalidad acumularán para el mismo límite máximo de beneficio mensual. Las promociones con MODO no se encuentran disponibles para compras realizadas en la localidad de Pilar, debido a la aplicación de la Tasa de Protección Ambiental Municipal del Partido de Pilar. Promoción válida en la República Argentina los días viernes, del 01/07/2026 al 30/11/2026 inclusive, para compras realizadas en comercios adheridos participantes, tanto en modalidad presencial como online. Válido para pagos efectuados mediante la billetera MODO con tarjetas de débito adheridas o con tarjetas de crédito adheridas en 1 (una) cuota. El beneficio es acumulable con otras promociones vigentes que apliquen pagando con MODO. Se otorgará un reintegro conforme las condiciones de cada entidad financiera adherida, con un tope máximo de reintegro de $25.000 por banco, por usuario y por mes calendario, para compras iguales o superiores a $100.000. La promoción",
-   "url": "https://www.jumbo.com.ar/descuentos-del-dia"
-  },
-  {
-   "fuente": "cencosud",
-   "super": [
     "disco",
     "jumbo"
    ],
@@ -371,14 +310,14 @@
    "medios": [
     "Crédito"
    ],
-   "tope": "desconocido",
+   "tope": null,
    "min": null,
    "vigencia": {
     "desde": "2026-01-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    },
    "online": null,
-   "texto": "PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIOS WEB OBTENIENDO UN 25% DE DESCUENTO EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERÍA Y LIMPIEZA. PROMOCIÓN LOS DÍAS JUEVES. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS DÍAS JUEVES DEL 01/10/2026 AL 30/11/2026 EN LA REPÚBLICA ARGENTINA CON TARJETA DE CRÉDITO CENCOPAY. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS, TAMPOCO APLICA PARA PAGOS REALIZADOS CON QR NI PARA COMPRAS EN LOS LOCALES \"DISCO EXPRESS\". (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIOS WEB OBTENIENDO UN 25% DE DESCUENTO EN PRODUCTOS SELECCIONADOS DE GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERÍA Y LIMPIEZA. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT (2) PROMOCIÓN VÁLIDA LOS DIAS JUEVES EN LOS LOCALES HABILITADOS Y SITIOS WEB OBTENIENDO SOLO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA. ESTA PROMOCIÓN NO APLICA PARA CLIENTES EN MORA O INHABILITADOS. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%, TASA EFECTIVA ANUAL: 0,0%, COSTO FINANCIERO TOTAL NOMINAL ANUAL: 0,0%. SISTEMA FRANCÉS DE AMORTIZACIÓN MENSUAL EL COSTO FINANCIERO TOTAL SE EXPRESA COMO TASA NOMINAL ANUAL CORRESPONDIENTE AL FLUJO DE FONDOS CONSIDERADO. EL COSTO FINANCIERO TOTAL NOMINAL ANUAL NO INCLUYE LA COMISIÓN MENSUAL DE ADMINISTRACIÓN DE CUENTA NI COSTOS ASOCIADOS AL MANTENIMIENTO DE LA TARJETA. CONSULTE ",
+   "texto": "PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIOS WEB OBTENIENDO UN 25% DE DESCUENTO EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERÍA Y LIMPIEZA. PROMOCIÓN LOS DÍAS JUEVES. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL Y BLACK. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 25% DE DESCUENTO SIN TOPE DE DESCUENTO EN JUMBO Y DISCO APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERIA Y LIMPIEZA.EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EN VEA APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS SIN MÍNIMO DE COMPRA. EN VEA EXCLUYE CONSERVAS DE TOMATE. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA PRESENCIAL Y NO PRESENCIAL (2) PROMOCIÓN VÁLIDA LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%, TASA EFECTIVA ANUAL: 0,0%, COSTO FINANCIERO TOTAL NOMINAL ANUAL: 0,0%. SISTEMA F",
    "url": "https://www.jumbo.com.ar/descuentos-del-dia"
   },
   {
@@ -546,988 +485,26 @@
    "super": [
     "vea"
    ],
-   "titulo": "CencoPay 25.00%",
+   "titulo": "CencoPay 24.99%",
    "bancos": [
     "CencoPay"
    ],
-   "pct": 25,
+   "pct": 24.99,
    "dias": [
     4
    ],
    "medios": [
     "Crédito"
    ],
-   "tope": "desconocido",
+   "tope": null,
    "min": null,
    "vigencia": {
     "desde": "2026-07-01",
-    "hasta": "2026-12-01"
+    "hasta": "2027-01-01"
    },
    "online": null,
-   "texto": "PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS DÍAS JUEVES DEL 01/10/2026 AL 30/11/2026 EN LA REPÚBLICA ARGENTINA CON TARJETA DE CRÉDITO CENCOPAY. 25% y 3 CUOTAS SIN INTERES EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS DÍAS JUEVES DEL 01/10/2026 AL 30/11/2026 EN LA REPÚBLICA ARGENTINA CON TARJETA DE CRÉDITO CENCOPAY. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS, TAMPOCO APLICA PARA PAGOS REALIZADOS CON QR NI PARA COMPRAS EN LOS LOCALES \"VEA EXPRESS\". (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIOS WEB DE VEA, OBTENIENDO UN 25% DE DESCUENTO EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS. EN LOS LOCALES Y SITIO WEB DE VEA NO INCLUYE PRODUCTOS SEÑALIZADOS CON CARTEL PRECIAZOS. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT (2) PROMOCIÓN VÁLIDA LOS DIAS JUEVES EN LOS LOCALES HABILITADOS Y SITIOS WEB DE VEA, OBTENIENDO SOLO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA. ESTA PROMOCIÓN NO APLICA PARA CLIENTES EN MORA O INHABILITADOS. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%, TASA EFECTIVA ANUAL: 0,0%, COSTO FINANCIERO TOTAL NOMINAL ANUAL: 0,0%. SISTEMA FRANCÉS DE AMORTIZACIÓN MENSUAL EL COSTO FINANCIERO TOTAL SE EXPRESA COMO TASA NOM",
+   "texto": "PROMOCIONES VÁLIDAS PARA COMPRAS REALIZADAS LOS DÍAS JUEVES DEL 01/10/2026 AL 30/11/2026 EN LA REPÚBLICA ARGENTINA CON TARJETA DE CRÉDITO CENCOPAY. 25% y 3 CUOTAS SIN INTERES EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS. PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN CENCOPAY.AR PROMOCIONES VÁLIDAS LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LA REPÚBLICA ARGENTINA EXCLUSIVO CON PAGOS CON QR Y TARJETA FISICA DE TARJETA DE CRÉDITO CENCOPAY INTERNACIONAL Y BLACK. NO ACUMULABLES CON OTRAS PROMOCIONES Y/O DESCUENTOS. ESTAS PROMOCIONES NO APLICAN PARA CLIENTES EN MORA O INHABILITADOS. (1) PROMOCIÓN VÁLIDA EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 25% DE DESCUENTO SIN TOPE DE DESCUENTO EN JUMBO Y DISCO APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, BEBIDAS SIN ALCOHOL, PERFUMERIA Y LIMPIEZA.EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EN VEA APLICA EN PRODUCTOS SELECCIONADOS DE LAS SECCIONES GALLETITAS, CHOCOLATES, GOLOSINAS, CONSERVA DE FRUTAS Y VERDURAS Y CERVEZAS SIN MÍNIMO DE COMPRA. EN VEA EXCLUYE CONSERVAS DE TOMATE. EL DESCUENTO SE EFECTIVIZARÁ EN EL CHECK OUT. EXCLUSIVO VENTA PRESENCIAL Y NO PRESENCIAL (2) PROMOCIÓN VÁLIDA LOS JUEVES DEL 01/12/2026 AL 31/12/2026 EN LOS LOCALES HABILITADOS Y SITIO WEB DE JUMBO, DISCO Y VEA OBTENIENDO 3 CUOTAS SIN INTERÉS EN TODA LA COMPRA SIN MÍNIMO DE COMPRA. (2) PLAN 3: TASA NOMINAL ANUAL: 0,0%,",
    "url": "https://www.jumbo.com.ar/descuentos-del-dia"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "84a8157a-2bbd-4053-98a7-2cb48f4a860e",
-   "titulo": "20% de descuento en un pago con Cuenta Digital de Carrefour Banco",
-   "subtitulo": "Descuento aplicado en el acto. Tope de devolución $10.000. NO INCLUYE CARNICERÍA, FRUTAS, VERDURAS, ELECTROS, BAZAR, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR NI PRECIO SÚPER BAJO TODOS LOS DÍAS.",
-   "validText": "Todos los Jueves de Noviembre",
-   "img": "Cuenta-Digital.webp",
-   "pct": 20,
-   "dias": [
-    4
-   ],
-   "tope": {
-    "m": 10000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Descuento aplicado en el acto. Tope de devolución $10.000. NO INCLUYE CARNICERÍA, FRUTAS, VERDURAS, ELECTROS, BAZAR, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR NI PRECIO SÚPER BAJO TODOS LOS DÍAS. · Todos los Jueves de Noviembre · DESCUENTO EXCLUSIVO ABONANDO CON CUENTA DIGITAL DE CARREFOUR BANCO. VÁLIDO TODOS LOS JUEVES DE NOVIEMBRE 2026 PARA LAS COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. NO VÁLIDO EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI NI EN COMERCIANTE.CARREFOUR.COM.AR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO, CON TOPE DE DESCUENTO DE $10.000 POR SEMANA, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. ACUMULABLE CON TODAS LAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; FRUTAS Y VERDURAS; BAZAR; TEXTIL; PRODUCTOS DE VENTA AL BULTO Y PACK FAMILIAR; ENVASES; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, RUTINI, SAN FELIPE. NICOLÁS CATENA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, RIBERA DEL CUARZO, MALBEC ARGENTINO, LEONCIO ARIZU, TERRAZA DE LOS ANDES, TRUMPETER, LA RURAL, RUTINI WINES, BODEGA 33 SUR, CATENA ZAPATA y GRUPO CLOS DE LOS 7. NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "110bec67-2e8a-4e40-84ca-3302e0e42ff8",
-   "titulo": "20% de descuento en un pago con tarjeta de crédito de Carrefour Banco",
-   "subtitulo": "Tope de devolución $10.000",
-   "validText": "Comprando todos los Jueves de Noviembre",
-   "img": "credito.png",
-   "pct": 20,
-   "dias": [
-    4
-   ],
-   "tope": {
-    "m": 10000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución $10.000 · Comprando todos los Jueves de Noviembre · DESCUENTO EXCLUSIVO ABONANDO CON TARJETA DE CRÉDITO MASTERCARD DE CARREFOUR BANCO. VÁLIDO TODOS LOS JUEVES DE NOVIEMBRE 2026 PARA LAS COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. NO VÁLIDO EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI NI EN COMERCIANTE.CARREFOUR.COM.AR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO, PARA COMPRAS EN UN (1) PAGO, CON TOPE DE DESCUENTO DE $10.000 POR SEMANA, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO VÁLIDO PARA COMPRAS EN CUOTAS. ACUMULABLE CON TODAS LAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; ENVASES; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, RUTINI, SAN FELIPE. NICOLÁS CATENA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, RIBERA DEL CUARZO, MALBEC ARGENTINO, LEONCIO ARIZU, TERRAZA DE LOS ANDES, TRUMPETER, LA RURAL, RUTINI WINES, BODEGA 33 SUR, CATENA ZAPATA y GRUPO CLOS DE LOS 7. NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE CARREFOUR. LA PROMOCIÓN NO APLICA A PAGOS A TRAVÉS DE BILLE",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "769e1ccc-4ebe-438c-bd78-91bd9358ccbc",
-   "titulo": "15% de descuento en tu compra con Cuenta Digital de Carrefour Banco.",
-   "subtitulo": "Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal",
-   "validText": "Viernes de Noviembre",
-   "img": "Cuenta-Digital.webp",
-   "pct": 15,
-   "dias": [
-    5
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal · Viernes de Noviembre · DESCUENTO EXCLUSIVO ABONANDO CON CUENTA DIGITAL DE CARREFOUR BANCO. VÁLIDO TODOS LOS VIERNES DEL 1 AL 30 DE NOVIEMBRE DE 2026 EN LAS TIENDAS \"HIPERMERCADOS CARREFOUR\", \"CARREFOUR MARKET\", \"CARREFOUR EXPRESS”. Y PARA COMPRAS ONLINE EN CARREFOUR.COM.AR, NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE CARREFOUR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO SIN TOPE, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO INCLUYE CARNICERÍA, HUEVOS DE GALLINA, FIAMBRERIA, FRUTAS, VERDURAS, ELECTROS, BAZAR, FERRETERÍA, AUTOMOTOR, JUGUETERÍA LIBRERÍA, COCINA, JARDINERÍA, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR , PRECIO SÚPER BAJO, NI PRODUCTOS DE LA CAMPAÑA \"BAJAMOS LOS PRECIOS\". ACUMULABLE CON TODAS LAS PROMOCIONES VIGENTES. NO APLICA EN OPERACIONES REALIZADAS CON DOS O MÁS MEDIOS DE PAGO COMBINADOS. PARA MAS INFORMACION INGRESAR A CARREFOUR.COM.AR O BANCODESERVICIOSFINANCIEROS.COM.AR.",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "7e387f4d-6b23-4b35-b4dd-67b53f131fec",
-   "titulo": "Hasta 3 Cuotas sin interés con Mercado Pago",
-   "subtitulo": "Pagando con cuotas sin tarjeta",
-   "validText": "Lunes y Miércoles de Noviembre",
-   "img": "mercado-pago -1 (1).webp",
-   "pct": null,
-   "dias": [
-    1,
-    3
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Pagando con cuotas sin tarjeta · Lunes y Miércoles de Noviembre · BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA, HASTA EL 30/11/2026. EL BENEFICIO CONSISTE 3 CUOTAS SIN INTERÉS PAGANDO CON LA OPCIÓN CUOTAS SIN TARJETAS, EN TODA TU COMPRA EN TODAS LAS SUCURSALES DE HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI, PAGANDO A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. \"MERCADO PAGO\" A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO LA \"APP\". FINANCIACIÓN EXCLUSIVA ABONANDO CON LA OPCIÓN CUOTAS SIN TARJETA DE MERCADO PAGO, SUJETA A REVISIÓN CREDITICIA, COMERCIAL, Y DE RIESGOS DE MERCADO LIBRE AL MOMENTO DE LA SOLICITUD EFECTUADA POR EL USUARIO. VÁLIDO TODOS LOS LUNES Y MIÉRCOLES DE AGOSTO 2026 EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI DE TODO EL PAÍS Y PARA COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. NO VÁLIDO EN COMERCIANTE.CARREFOUR.COM.AR. HASTA 3 CUOTAS SIN INTERÉS TEM = TASA EFECTIVA MENSUAL 0,00%, TEA = TASA EFECTIVA ANUAL 0,00%, TNA = TASA NOMINAL ANUAL 0,00%, CFT = COSTO FINANCIERO TOTAL 0,00% CON IVA Y SIN IVA. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE C",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "23af46b4-aad8-4ab6-9716-29bda4307a1b",
-   "titulo": "10% de descuento en tu compra ¡Sin Tope!",
-   "subtitulo": "Exclusivo con dinero en cuenta. Ver exclusiones en el legal",
-   "validText": "Todos los Viernes de Noviembre",
-   "img": "mercado-pago -1 (1) (1).webp",
-   "pct": 10,
-   "dias": [
-    5
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Exclusivo con dinero en cuenta. Ver exclusiones en el legal · Todos los Viernes de Noviembre · \"PROMOCIÓN VÁLIDA TODOS LOS MIÉRCOLES HASTA EL 30/11/2026 INCLUSIVE. PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"\"PAGO CLAVE DNI\"\" Y/O QR DE LA APLICACIÓN CUENTA DNI EN TODAS LAS TIENDAS CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. EL BENEFICIO ESTARÁ A CARGO DE CARREFOUR. EL DESCUENTO SE REALIZARÁ EN EL MOMENTO DE LA COMPRA, EN EL MISMO INSTANTE EN QUE SE COBRE AL CLIENTE POR LA LÍNEA DE CAJA DEL ESTABLECIMIENTO. VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA, SE EXCLUYEN DE LA PROMOCIÓN NO INCLUYE CARNICERÍA, FRUTAS, FIAMBRERIA, VERDURAS, HUEVOS DE GALLINAS, ELECTROS, BAZAR, FERRETERÍA, AUTOMOTOR, JUGUETERÍA LIBRERÍA, COCINA, JARDINERÍA, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR NI “PRECIO SÚPER BAJO”, “OFERTONES SÓLO POR HOY” NI PRODUCTO DE LA CAMPAÑA “BAJAMOS LOS PRECIOS”. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "5b3a5ac4-b292-4228-9cc1-c8deab420fe8",
-   "titulo": "10% de descuento si sos parte de Mi Carrefour y beneficiario de Anses o mayor de 60 años.",
-   "subtitulo": "Tope de devolución: $35.000. No incluye carnicería, huevos de gallina, ni electro",
-   "validText": "Lunes, Martes, Miércoles de Noviembre",
-   "img": "anses.webp",
-   "pct": 10,
-   "dias": [
-    1,
-    2,
-    3
-   ],
-   "tope": {
-    "m": 35000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "Tope de devolución: $35.000. No incluye carnicería, huevos de gallina, ni electro · Lunes, Martes, Miércoles de Noviembre · VÁLIDO DE LUNES A MIÉRCOLES HASTA EL 30/11/26 INCLUSIVE. EXCLUSIVO EN HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR.COM.AR Y EN EL CASO DE CARREFOUR MAXI PARA COMPRAS DE CLIENTES MINORISTAS. TOPE DE DESCUENTO MENSUAL: $35.000. VÁLIDO CON MI CARREFOUR PARA MAYORES DE 60 AÑOS O ANSES. BENEFICIO NO ACUMULABLE CON OTRAS PROMOCIONES. NO INCLUYE ELECTRO, MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS, TRACTORES, * LA PROMOCIÓN NO INCLUYE LAS SIGUIENTES BODEGAS Y MARCAS: ÁLAMOS, ALTALAND, ANGÉLICA ZAPATA, ARUMA, BIRTH OF CABERNET, CARO, CASA DE HERRERO, CHANDON, CUCHILLO DE PALO, D.V. CATENA, EL ENEMIGO, LA POSTA, LUCA BESO DE DANTE, LUIGI BOSCA, NICASIA, NICO BY LUCA, OJO DE BUEN CUBERO, RUTINI, SAINT FELICIEN, SAN FELIPE Y VALMONT. LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2 NI CARNICERÍA: CARNE VACUNA, POLLO, CORTES DE CERDO, EMBUTIDOS Y HUEVOS DE GALLINA. PARA MÁS INFORMACIÓN CONSULTE EN WWW.CARREFOUR.COM.AR. O COMUNÍQUESE GRATUITAMENTE AL TELÉFONO 0-800-444-8484.",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "b5c992e9-296a-4f82-b712-823f6fcd1c4d",
-   "titulo": "10% de descuento en tu compra con Cuenta Digital de Carrefour Banco.",
-   "subtitulo": "Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal",
-   "validText": "Todos los Sábados y Domingos de Noviembre",
-   "img": "Cuenta-Digital.webp",
-   "pct": 10,
-   "dias": [
-    6,
-    7
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "Acumulable con todas las promos ¡Sin Tope!. Ver exclusiones en el legal · Todos los Sábados y Domingos de Noviembre · DESCUENTO EXCLUSIVO ABONANDO CON CUENTA DIGITAL DE CARREFOUR BANCO. VÁLIDO TODOS LOS SÁBADOS Y DOMINGOS DEL 1 AL 30 DE NOVIEMBRE DE 2026 EN LAS TIENDAS \"HIPERMERCADOS CARREFOUR\", \"CARREFOUR MARKET\", \"CARREFOUR EXPRESS\". Y PARA COMPRAS ONLINE EN CARREFOUR.COM.AR, NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE CARREFOUR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO SIN TOPE, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO INCLUYE CARNICERÍA, HUEVOS DE GALLINA, FRUTAS, VERDURAS, ELECTROS, BAZAR, FIAMBRERIA, FERRETERÍA, AUTOMOTOR, JUGUETERÍA LIBRERÍA, COCINA, JARDINERÍA, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR NI PRECIO SÚPER BAJO, NI PRODUCTOS DE LA CAMPAÑA \"BAJAMOS LOS PRECIOS\". ACUMULABLE CON TODAS LAS PROMOCIONES VIGENTES. PARA MAS INFORMACION INGRESAR A CARREFOUR.COM.AR O BANCODESERVICIOSFINANCIEROS.COM.AR. OTORGA BANCO DE SERVICIOS FINANCIEROS CARREFOUR S.A.U. CUIT 30-69726589-5, INSCRIPTA EN EL RPC EL 14/07/1998, CON N° 5705, L II DE SA, BERUTI 2915, CABA (C1425BBI).",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "0c2f0d65-47c0-4a7a-9a3d-def6ed32ecbe",
-   "titulo": "15% de descuento con Club La Nación. ¡Sin Tope!",
-   "subtitulo": "No incluye electro ni carnicería",
-   "validText": "Lunes de Noviembre",
-   "img": "club_lanacion - 1.webp",
-   "pct": 15,
-   "dias": [
-    1
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "No incluye electro ni carnicería · Lunes de Noviembre · PROMOCIÓN VÁLIDA TODOS LOS LUNES HASTA EL 30/11/2026, PRESENTANDO DNI DEL TITULAR DE CLUB LA NACIÓN EN LÍNEA DE CAJAS. VÁLIDO EN TIENDAS “HIPERMERCADOS CARREFOUR”, “CARREFOUR MARKET” Y “CARREFOUR EXPRESS” DE TODO EL PAÍS Y EN CARREFOUR.COM.AR. NO VÁLIDO EN CARREFOUR MAXI. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO SIN TOPE, DESCUENTO NO VALIDO ABONANDO A TRAVÉS DE PLATAFORMAS DIGITALES DE PAGO. LAS PERSONAS QUE QUIERAN ACCEDER AL BENEFICIO DEBEN ESTAR REGISTRADOS AL PROGRAMA CLUB LA NACIÓN, AL MENOS, 24HS ANTES DEL COMIENZO DEL MISMO. PARA COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR, INGRESANDO EL CUPÓN DE DESCUENTO OBTENIDO EN CLUB LA NACION O ASOCIANDO EL BENEFICIO A TU CUENTA. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN, SONIDO, PRODUCTOS DE LAS SIGUIENTES BODEGAS Y MARCAS: ÁLAMOS, ALTALAND, ANGÉLICA ZAPATA, ARUMA, BIRTH OF CABERNET, CARO, CASA DE HERRERO, CHANDON, CUCHILLO DE PALO, D.V. CATENA, EL ENEMIGO, LA POSTA, LUCA BESO DE DANTE, LUIGI BOSCA, NICASIA, NICO BY LUCA, OJO DE BUEN CUBERO, RUTINI, SAINT FELICIEN, SAN FELIPE Y VALMONT, LECHES INFANTILES Y MATERNIZADAS ETAPAS 1 Y 2, CARNICERÍA CARNE VACUNA, POLLO, HUEVOS DE GALLINA, CERDO Y EMBUTIDOS Y CONSERVADORAS DE CERVEZA. PARA MÁS I",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "786f679d-d304-4322-a9eb-b7779e0647e5",
-   "titulo": "3 cuotas sin interés en tu compra con Tarjeta de Crédito de Carrefour Banco.",
-   "subtitulo": "null",
-   "validText": "Todos los sábados y domingos de Noviembre",
-   "img": "carrefour-Credito.webp",
-   "pct": null,
-   "dias": [
-    6,
-    7
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "null · Todos los sábados y domingos de Noviembre · FINANCIACIÓN EXCLUSIVA ABONANDO CON TARJETA DE CRÉDITO DE CARREFOUR BANCO. EN TODA TU COMPRA. VIGENTE TODOS LOS SÁBADOS Y DOMINGOS DESDE EL 1 AL 30 DE NOVIEMBRE DE 2026 INCLUSIVE. VÁLIDO EN HIPERMERCADOS CARREFOUR DEL PAÍS, CARREFOUR MARKET,CARREFOUR EXPRESS, CARREFOUR MAXI Y PARA COMPRAS ON LINE EN CARREFOUR.COM.AR. CUOTAS SIN INTERÉS T.E.M.=TASA EFECTIVA MENSUAL 0,00%, T.E.A.=TASA EFECTIVA ANUAL 0,00%, T.N.A.=TASA NOMINAL ANUAL 0,00% COSTO FINANCIERO TOTAL = C.F.T. 0,00% CON IVA Y SIN IVA. LAS PROMOCIONES Y/O PRECIOS DE OFERTAS PUBLICADOS NO SON ACUMULABLES CON OTRAS PROMOCIONES VIGENTES. APROBACIÓN SUJETA A EVALUACIÓN CREDITICIA. OTORGA Y FINANCIA BANCO DE SERVICIOS FINANCIEROS S.A. INSCRIPTA EN EL RPC EL 14/07/1998, CON N° 5705, LII DE SA, BERUTI 2915, CABA (C1425BBI).",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "2be11499-17aa-4d95-8937-45a2837c3d51",
-   "titulo": "15% de Ahorro con tarjeta de débito y en un pago con tarjeta de credito Visa, Mastercard y Amex.",
-   "subtitulo": "Tope de devolución (POR MES Y POR CUENTA) $10.000 - Exclusivo para clientes con plan sueldo. Ver exclusiones en el legal.",
-   "validText": "Todos los Miércoles de Noviembre",
-   "img": "-_Promo-bancaria_patagonia.webp",
-   "pct": 15,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 10000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Tope de devolución (POR MES Y POR CUENTA) $10.000 - Exclusivo para clientes con plan sueldo. Ver exclusiones en el legal. · Todos los Miércoles de Noviembre · PROMOCIÓN VÁLIDA LOS DÍAS MIERCOLES HASTA EL 30/11/2026. PARA COMPRAS REALIZADAS CON TARJETA DE DÉBITO Y EN 1 PAGO CON TARJETAS DE CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. VÁLIDO PARA HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI. (1) 20% DE AHORRO CON TOPE DE $15.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO. (2) 25% DE AHORRO CON TOPE DE $20.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA PLUS. (3) 35% DE AHORRO CON TOPE DE $25.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA SINGULAR. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. QUEDAN EXCLUIDOS DE LOS DESCUENTOS ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN Y SONIDO, MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS, TRACTORES, L",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "fde9dbc1-5134-4b4f-9279-14440543c66d",
-   "titulo": "20% de descuento con Tarjeta de Crédito de Carrefour Banco. En el acto ¡Sin Tope!",
-   "subtitulo": "No incluye carnicería, huevos de gallina, ni electro.",
-   "validText": "Todos los Martes de Noviembre",
-   "img": "carrefour-Credito.webp",
-   "pct": 20,
-   "dias": [
-    2
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "ecommerce"
-   ],
-   "online": null,
-   "texto": "No incluye carnicería, huevos de gallina, ni electro. · Todos los Martes de Noviembre · SUJETO A CONDICIONES DE OTORGAMIENTO Y/O APROBACIÓN CREDITICIA. 20% DE DESCUENTO EXCLUSIVO ABONANDO CON TARJETA DE CRÉDITO DE CARREFOUR BANCO. VÁLIDO LOS MARTES A PARTIR DE MAYO 2024 HASTA EL 30 DE NOVIEMBRE DE 2026. EN LAS TIENDAS \"HIPERMERCADOS CARREFOUR\", \"CARREFOUR MARKET\", \"CARREFOUR EXPRESS\" DE TODO EL PAÍS Y PARA COMPRAS ON LINE EN CARREFOUR.COM.AR. NO VÁLIDOS EN CARREFOUR MAXI. LOS DESCUENTOS SE HARÁN EFECTIVOS EN EL ACTO SIN TOPE, DESCUENTOS NO VALIDOS ABONANDO A TRAVÉS DE PLATAFORMAS DIGITALES DE PAGO. EXCLUSIVOS PARA CONSUMO FAMILIAR. NO ACUMULABLES CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DE LOS DESCUENTOS ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN, SONIDO, PRODUCTOS DE BODEGAS CHANDON, TRUMPETER, LEONCIO ARIZU, LA RURAL, RUTINI WINES, BODEGA 33° SUR, CATENA ZAPATA, TERRAZAS DE LOS ANDES, SAINT FELICIEN, GRUPO CLOS DE LOS 7, LECHES INFANTILES Y MATERNIZADAS ETAPAS 1 Y 2, CARNICERIA (HUEVOS DE GALLINA, CARNE VACUNA, POLLO, CERDO Y EMBUTIDOS) Y CONSERVADORAS DE CERVEZA. PARA MAS INFORMACION INGRESAR A CARREFOUR.COM.AR O BANCODESERVICIOSFINANCIEROS.COM.AR. OTORGA BANCO DE SERVICIOS FINANCIEROS S.A., CUIT 30-69726589-5, INSCRIPTA EN EL RPC EL 14/07/1998, CON N° 5705, L II DE SA, BERUTI 2915, CABA (C1425BBI).",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "ba41ecad-8c25-48ec-ba8e-6f3870030d41",
-   "titulo": "Ahorra con MODO. 10% Acumulable. Pagando desde tu App.",
-   "subtitulo": "Tope: $10.000 por banco por mes. Mínimo de compra: $20.000",
-   "validText": "Miércoles 18 y 25 de Noviembre",
-   "img": "logo-modo.png",
-   "pct": 10,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 10000,
-    "p": "mes"
-   },
-   "min": 20000,
-   "vigencia": {
-    "desde": "2026-11-18",
-    "hasta": "2026-11-26"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express"
-   ],
-   "online": null,
-   "texto": "Tope: $10.000 por banco por mes. Mínimo de compra: $20.000 · Miércoles 18 y 25 de Noviembre · PROMOCIÓN VÁLIDA EN ARGENTINA LOS DÍAS 18/11/2026 Y 25/11/2026 EN CARREFOUR HIPERMERCADOS, CARREFOUR MARKET Y CARREFOUR EXPRESS. NO VÁLIDO EN CARREFOUR MAXI NI EN CARREFOUR.COM.AR. PLAY DIGITAL S.A., CUIT 30_71682943_6, LA PAMPA 1445 13°, CABA. PARA MÁS INFORMACIÓN, CONDICIONES Y/Ó LIMITACIONES APLICABLES, CONSULTÁ EN WWW.MODO.COM.AR/PROMOS",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "03141397-1da7-4b15-9365-699cced2e41f",
-   "titulo": "Hasta 3 cuotas sin interés. Pagando con QR.",
-   "subtitulo": "Exclusivo con tarjeta de crédito de Mercado Pago. En compras a partir de $150.000",
-   "validText": "Todos los días de Noviembre",
-   "img": "mercado-pago -1.webp",
-   "pct": null,
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "tope": "desconocido",
-   "min": 150000,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Exclusivo con tarjeta de crédito de Mercado Pago. En compras a partir de $150.000 · Todos los días de Noviembre · BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA HASTA EL 30/11/2026. 3 CUOTAS SIN INTERÉS VÁLIDO EN COMPRAS A PARTIR DE LOS $150.000 PAGANDO CON QR DE MERCADO PAGO, EN TODA TU COMPRA EN TODAS LAS SUCURSALES DE HIPERMER CADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZA DOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2°, C.A.B.A",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "cfacf947-87b1-4de8-80ae-fdf997e89a25",
-   "titulo": "20% de Ahorro con tarjeta de débito y en un pago con tarjeta de credito Visa, Mastercard y Amex - Exclusivo para clientes con plan sueldo plus.",
-   "subtitulo": "Tope de devolución (POR MES Y POR CUENTA) $15.000 - Exclusivo para clientes con plan sueldo plus. Ver exclusiones en el legal.",
-   "validText": "Todos los Miércoles de Noviembre",
-   "img": "-_Promo-bancaria_patagonia.webp",
-   "pct": 20,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 15000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Tope de devolución (POR MES Y POR CUENTA) $15.000 - Exclusivo para clientes con plan sueldo plus. Ver exclusiones en el legal. · Todos los Miércoles de Noviembre · PROMOCIÓN VÁLIDA LOS DÍAS MIERCOLES HASTA EL 30/11/2026. PARA COMPRAS REALIZADAS CON TARJETA DE DÉBITO Y EN 1 PAGO CON TARJETAS DE CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. VÁLIDO PARA HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI. (1) 20% DE AHORRO CON TOPE DE $15.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO. (2) 25% DE AHORRO CON TOPE DE $20.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA PLUS. (3) 35% DE AHORRO CON TOPE DE $25.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA SINGULAR. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. QUEDAN EXCLUIDOS DE LOS DESCUENTOS ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN Y SONIDO, MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS, TRACTOR",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "4f9ac242-778f-11f0-b37f-f9b6f2b5c87b",
-   "titulo": "Si sos empleado/a público todos los jueves",
-   "subtitulo": "En Alimentos secos, Congelados, Lácteos, Fiambres, Bebidas, Limpieza y Perfumería. Tope máximo de descuento mensual $ 20.000",
-   "validText": "Todos los jueves de Noviembre",
-   "img": "Logo-MiCRF-Clasico_382x12511.png",
-   "pct": 15,
-   "dias": [
-    4
-   ],
-   "tope": {
-    "m": 20000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "En Alimentos secos, Congelados, Lácteos, Fiambres, Bebidas, Limpieza y Perfumería. Tope máximo de descuento mensual $ 20.000 · Todos los jueves de Noviembre · PROMOCIÓN VÁLIDA LOS DIAS JUEVES HASTA EL 30/11/2026, EXCLUSIVO EN HIPERMERCADOS CARREFOUR Y CARREFOUR MARKET DE LAS PROVINCIAS DE: SANTA FE, FORMOSA, NEUQUÉN, SALTA, RÍO NEGRO, TIERRA DEL FUEGO, Y DE LAS CUIDADES DE: MAR DEL PLATA, TANDIL, BALCARCE, PERGAMINO, BAHÍA BLANCA, OLAVARRÍA Y SAN NICOLÁS.. VÁLIDO PARA EMPLEADAS/OS PÚBLICOS QUE TRABAJEN EN: EDUCACIÓN, JUSTICIA, REGISTRO, ENERGÍA , CULTURA, SALUD, TURISMO, PREFECTURA, TRÁNSITO, DEPORTE, TRANSPORTE, DESARROLLO SOCIAL, CUALQUIER DEPENDENCIA NACIONAL, PROVINCIAL O MUNICIPAL. NO VÁLIDO EN CARREFOUR EXPRESS, CARREFOUR MAXI NI EN CARREFOUR.COM.AR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. SÓLO PARA CONSUMO FAMILIAR. TOPE MÁXIMO DE DESCUENTO MENSUAL $ 20.000. CONSULTA BASES Y CONDICIONES EN ATENCIÓN AL CLIENTE. PARA MÁS INFORMACIÓN CONSULTE EN WWW.CARREFOUR.COM.AR O COMUNÍQUESE AL TELÉFONO 0-800-444-8484.",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "ad2d57fe-3e0f-494e-9ee1-ec4ff9b0f8d4",
-   "titulo": "30% de Ahorro con tarjeta de débito y en un pago con tarjeta de credito Visa, Mastercard y Amex",
-   "subtitulo": "Tope de devolución (POR MES Y POR CUENTA) $20.000 - Exclusivo para clientes con plan sueldo singular. Ver exclusiones en el legal",
-   "validText": "Todos los Miércoles de Noviembre",
-   "img": "-_Promo-bancaria_patagonia.webp",
-   "pct": 30,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 20000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Tope de devolución (POR MES Y POR CUENTA) $20.000 - Exclusivo para clientes con plan sueldo singular. Ver exclusiones en el legal · Todos los Miércoles de Noviembre · PROMOCIÓN VÁLIDA LOS DÍAS MIERCOLES HASTA EL 30/11/2026. PARA COMPRAS REALIZADAS CON TARJETA DE DÉBITO Y EN 1 PAGO CON TARJETAS DE CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. VÁLIDO PARA HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI. (1) 20% DE AHORRO CON TOPE DE $15.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO. (2) 25% DE AHORRO CON TOPE DE $20.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA PLUS. (3) 35% DE AHORRO CON TOPE DE $25.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO VISA DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA SINGULAR. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. QUEDAN EXCLUIDOS DE LOS DESCUENTOS ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN Y SONIDO, MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS, TRAC",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "35d30d5f-567a-11f0-b37f-c2cb70a90ede",
-   "titulo": "10% de descuento en tu compra con Cuenta DNI ¡Sin Tope!. Y si sos jubilado, tenes 5% de descuento adicional.",
-   "subtitulo": "Mínimo de compra $20.000. Promoción acumulable. Si sos jubilado tope de $5.000. Ver exclusiones en el legal",
-   "validText": "Todos los Miércoles de Noviembre",
-   "img": "Cuenta_dni.png",
-   "pct": 10,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 5000,
-    "p": "compra"
-   },
-   "min": 20000,
-   "vigencia": {
-    "desde": "2025-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express"
-   ],
-   "online": null,
-   "texto": "Mínimo de compra $20.000. Promoción acumulable. Si sos jubilado tope de $5.000. Ver exclusiones en el legal · Todos los Miércoles de Noviembre · PROMOCIÓN VÁLIDA TODOS LOS MIÉRCOLES HASTA EL 30/11/2026 INCLUSIVE. PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"PAGO CLAVE DNI\" Y/O QR DE LA APLICACIÓN CUENTA DNI EN TODAS LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET Y CARREFOUR EXPRESS. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. EL BENEFICIO ESTARÁ A CARGO DE CARREFOUR. EL DESCUENTO SE REALIZARÁ EN EL MOMENTO DE LA COMPRA, EN EL MISMO INSTANTE EN QUE SE COBRE AL CLIENTE POR LA LÍNEA DE CAJA DEL ESTABLECIMIENTO. VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA, SE EXCLUYEN DE LA PROMOCIÓN NO INCLUYE CARNICERÍA, HUEVOS DE GALLINA, FRUTAS, VERDURAS,FIAMBRERIA, ELECTROS, BAZAR, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR, PRECIO SÚPER BAJO TODOS LOS DÍAS, NI PRODUCTOS DE LA CAMPAÑA \"BAJAMOS LOS PRECIOS\". PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. ACUMULABLE CON PRODUCTOS EN OFERTA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETA",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "804da576-8555-478d-b33b-b82663eab002",
-   "titulo": "10% de descuento en tu compra con Cuenta DNI ¡Sin Tope!. Y si sos jubilado, tenes 5% de descuento adicional.",
-   "subtitulo": "No acumulable con otras promociones y/o folletos vigentes. Ver exluciones en el legal",
-   "validText": "Todos los Miércoles de Noviembre",
-   "img": "Cuenta_dni.png",
-   "pct": 10,
-   "dias": [
-    3
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "maxi"
-   ],
-   "online": null,
-   "texto": "No acumulable con otras promociones y/o folletos vigentes. Ver exluciones en el legal · Todos los Miércoles de Noviembre · PROMOCIÓN VÁLIDA TODOS LOS MIÉRCOLES HASTA EL 30/11/2026 INCLUSIVE. PARA COMPRAS REALIZADAS A TRAVÉS DE LA FUNCIONALIDAD \"PAGO CLAVE DNI\" Y/O QR DE LA APLICACIÓN CUENTA DNI EN TODAS LAS TIENDAS CARREFOUR MAXI. LA NÓMINA DE ADHERIDOS SE PODRÁ CONSULTAR EN WWW.BANCOPROVINCIA.COM.AR. BONIFICACIÓN DEL 10%. SIN TOPE DE REINTEGRO. EL BENEFICIO ESTARÁ A CARGO DE CARREFOUR. EL DESCUENTO SE REALIZARÁ EN EL MOMENTO DE LA COMPRA, EN EL MISMO INSTANTE EN QUE SE COBRE AL CLIENTE POR LA LÍNEA DE CAJA DEL ESTABLECIMIENTO. VÁLIDA ÚNICAMENTE PARA VENTA MINORISTA, SE EXCLUYEN DE LA PROMOCIÓN NO INCLUYE CARNICERÍA, HUEVOS DE GALLINA, FIAMBRERIA, FRUTAS, VERDURAS, ELECTROS, BAZAR, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR NI PRECIO SÚPER BAJO TODOS LOS DÍAS. PARA MÁS INFORMACIÓN CONSULTE EN EL SITIO WEB DE SU ENTIDAD BANCARIA. LA PROMOCIÓN NO APLICA A COMPRAS REALIZADAS CON CUENTA DNI MEDIANTE LA LECTURA DEL CÓDIGO QR DE MERCADO PAGO U OTRAS BILLETERAS DIGITALES NI LAS ABONADAS CON TARJETA DE CRÉDITO VISA Y/O MASTERCARD Y/O VISA DÉBITO O TRANSFERENCIAS A TRAVÉS DE LA APLICACIÓN. EL DESCUENTO PROMOCIONADO APLICARÁ SOBRE EL PRECIO CONTADO EN CONCORDANCIA CON RESOLUCIÓN 51 Y 240 /2017 MINISTERIO DE PRODUCCIÓN DE LA NACIÓN SECRETARÍA DE COMERCIO. EJEMPLOS REPRESENTATIVOS: (1) QUIEN REALICE UNA COMPRA DE $30.000. RECIBIRÁ UN REINTEGRO DE $3.000. (2) QUIEN REALICE UNA COMPRA DE $80",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "b4c98e44-7791-11f0-b37f-e8bc7e01c88f",
-   "titulo": "Si sos empleada/o público todos los miércoles",
-   "subtitulo": "En Alimentos secos, Congelados, Lácteos, Fiambres, Bebidas, Limpieza y Perfumería. Tope máximo de descuento mensual $ 20.000",
-   "validText": "Todos los miércoles de Noviembre",
-   "img": "Logo-MiCRF-Clasico_382x12511.png",
-   "pct": 15,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 20000,
-    "p": "mes"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "En Alimentos secos, Congelados, Lácteos, Fiambres, Bebidas, Limpieza y Perfumería. Tope máximo de descuento mensual $ 20.000 · Todos los miércoles de Noviembre · PROMOCIÓN VÁLIDA LOS DÍAS MIÉRCOLES HASTA EL 30/11/2026, EXCLUSIVO EN HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI DE LAS PROVINCIAS DE CHACO, CHUBUT, CÓRDOBA, CORRIENTES, TUCUMÁN, SANTA CRUZ, JUJUY, SAN JUAN, ENTRE RÍOS, CATAMARCA, LA RIOJA, SAN LUIS, LA PAMPA Y MENDOZA. VÁLIDO PARA EMPLEADAS/OS PÚBLICOS QUE TRABAJEN EN: EDUCACIÓN, JUSTICIA, REGISTRO, ENERGÍA, CULTURA, SALUD, TURISMO, PREFECTURA, TRÁNSITO, DEPORTE, TRANSPORTE, DESARROLLO SOCIAL, CUALQUIER DEPENDENCIA NACIONAL, PROVINCIAL O MUNICIPAL.NO VÁLIDO EN CARREFOUR EXPRESS, CARREFOUR MAXI NI EN CARREFOUR.COM.AR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. SÓLO PARA CONSUMO FAMILIAR. TOPE MÁXIMO DE DESCUENTO MENSUAL $ 20.000. CONSULTA BASES Y CONDICIONES EN ATENCIÓN AL CLIENTE. PARA MÁS INFORMACIÓN CONSULTE EN WWW.CARREFOUR.COM.AR O COMUNÍQUESE AL TELÉFONO 0-800-444-8484.",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "0c9b6cc3-9b6f-11ef-b37f-9e3aeda600bd",
-   "titulo": "15% de descuento SIN TOPE en tu compra. Acumulable con todas las promos.",
-   "subtitulo": "Exclusivo con dinero en cuenta. Mínimo de compra $20.000. Ver exclusiones en el legal",
-   "validText": "Todos los jueves de Noviembre",
-   "img": "mercado-pago -1 (1) (1).webp",
-   "pct": 15,
-   "dias": [
-    4
-   ],
-   "tope": null,
-   "min": 20000,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express"
-   ],
-   "online": null,
-   "texto": "Exclusivo con dinero en cuenta. Mínimo de compra $20.000. Ver exclusiones en el legal · Todos los jueves de Noviembre · BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA, HASTA EL 30/11/2026. PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. “MERCADO PAGO” A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO LA “APP”, ELIGIENDO COMO MEDIO DE PAGO DINERO EN CUENTA. EL BENEFICIO CONSISTE ENUN 15% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN TODA TU COMPRA EN TODAS LAS SUCURSALES DE HIPERMERCADOS CARREFOUR,CARREFOUR MARKET Y CARREFOUR EXPRESS \"EL “BENEFICIO”. NO VALIDO PARA WWW.CARREFOUR.COM.AR NI CARREFOUR MAXI. EL BENEFICIO ESTARÁ A CARGO DE INC S.A. Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30703088534, CASEROS 3039, PISO 2o, CABA”. PROMOCIÓN NO VÁLIDA PARA COMPRAS EN CUOTAS CON TARJETAS DE CRÉDITO EMITIDAS EN EL EXTERIOR, TARJETAS DE COMPRA Y/U ORDEN DE COMPRA Y/O SIMILARES EMITIDAS POR CARREFOUR ARGENTINA, COMPRAS ABONADAS EN EUROS, DÓLARES NI TICKETS O CON LA APLICACIÓN DE MERCADO PAGO NI TARJETAS DE PROGRAMAS DE AYUDA SOCIAL.SOLO PARA CONSUMO FAMILIAR. LA PROMOCIÓN NO INCLUYE CARNICERÍA, FIAMBRERIA, HUEVOS DE GALLINA, FRUTAS, VERDURAS, ELECTROS, BAZAR, FERRETERÍA, AUTOMOTOR, JUGUETERÍA LIBRERÍA, COCINA, JARDINERÍA, TEXTIL, OFERTÓN POR BULTO, PACK F",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "b1d02a96-6153-40b6-908d-6cf647a2f90c",
-   "titulo": "20% de descuento en un pago con tarjeta de debito y crédito Visa del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $15.000",
-   "validText": "Programando la entrega de tu pedido para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 20,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 15000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $15.000 · Programando la entrega de tu pedido para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON PLAN SUELDO COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. 20% DE AHORRO CON TOPE DE $15.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA CLÁSICO. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "edd8efce-47a2-11f0-b37f-9ee369df15b9",
-   "titulo": "4 cuotas sin interés para toda la compra.",
-   "subtitulo": "Válido para tiendas de AMBA, Mendoza, Córdoba, Catamarca, San Luis y Resistencia",
-   "validText": "Todos los días de Noviembre",
-   "img": "NaranjaX-logoxxx.png",
-   "pct": null,
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "tope": "desconocido",
-   "min": null,
-   "vigencia": {
-    "desde": "2025-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "hyper",
-    "market",
-    "express",
-    "maxi"
-   ],
-   "online": null,
-   "texto": "Válido para tiendas de AMBA, Mendoza, Córdoba, Catamarca, San Luis y Resistencia · Todos los días de Noviembre · BENEFICIO VÁLIDO TODOS LOS DÍAS HASTA EL 30/11/2026 INCLUSIVE. VÁLIDO PARA TIENDAS HIPERMERCADO CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS Y CARREFOUR MAXI DE ARGENTINA DEL AMBA, PROVINCIA DE CÓRDOBA, PROVINCIA DE MENDOZA, PROVINCIA DE CATAMAR- CA, PROVINCIA DE SAN LUIS Y CIUDAD DE RESISTENCIA. NO VÁLIDO PARA COMPRAS EN WWW.CARREFOUR.COM.AR. BENEFICIO VÁLIDO PARA TITULA- RES Y ADICIONALES DE TARJETA DE CRÉDITO NARANJA X DE TODO EL PAÍS QUE COMPREN EN PLAN 4 CUOTAS CERO INTERÉS: COSTO FINANCIERO TOTAL: CFT 0%; TASA EFECTIVA ANUAL: TEA 0%; TASA NOMINAL ANUAL: TNA 0%. BENEFICIO NO VÁLIDO PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX NI PARA TRANSACCIONES REALIZADAS EN AGRUPADORES Y BILLETERAS VIRTUALES EN CASO DE FUERZA MAYOR Y/O CASO FORTUITO QUE GENERE ALGUNA IMPOSIBILIDAD PARA LLEVAR A CABO EL BENEFICIO O PARA CONTINUAR CON EL MISMO, NARANJA X PODRÁ SUSPENDER DEFINITIVAMENTE O TRANSITORIAMENTE EL BENEFICIO, COMO ASÍ TAMBIÉN INTRODUCIR LAS MODIFICACIONES PERTINENTES. LA TARJETA DE CRÉDITO ES COMERCIALIZADA POR TARJETA NARANJA S. A.U. CUIT 30685376349, LA TABLADA 451, CÓRDOBA",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "80535941-4718-4886-b580-f2b8f5861963",
-   "titulo": "10% de descuento en tu compra con Cuenta Digital de Carrefour Banco.",
-   "subtitulo": "¡Sin Tope! No acumulable con otras promociones y/o folletos vigentes. Ver exclusiones en el legal",
-   "validText": "Todos los Sábados y Domingos de Noviembre",
-   "img": "Cuenta-Digital.webp",
-   "pct": 10,
-   "dias": [
-    6,
-    7
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-09-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "maxi"
-   ],
-   "online": null,
-   "texto": "¡Sin Tope! No acumulable con otras promociones y/o folletos vigentes. Ver exclusiones en el legal · Todos los Sábados y Domingos de Noviembre · 10% DE DESCUENTO EXCLUSIVO ABONANDO CON CUENTA DIGITAL DE CARREFOUR BANCO. VÁLIDO TODOS LOS SÁBADOS Y DOMINGOS DE NOVIEMBRE DE 2026 EN LAS TIENDAS CARREFOUR MAXI DE TODO EL PAÍS. NO INCLUYE CARNICERÍA, FIAMBRERIA, HUEVOS DE GALLINA, FRUTAS, VERDURAS, ELECTROS, BAZAR, FERRETERÍA, AUTOMOTOR, JUGUETERÍA LIBRERÍA, COCINA, JARDINERÍA, TEXTIL, OFERTÓN POR BULTO, PACK FAMILIAR, PRECIO SÚPER BAJO, NI PRODUCTOS DE LA CAMPAÑA \"BAJAMOS LOS PRECIOS\", PARA MÁS INFORMACIÓN INGRESAR A BANCODESERVICIOSFINANCIEROS.COM.AR. OTORGA BANCO DE SERVICIOS FINANCIEROS CARREFOUR S.A.U CUIT 30-69726589-5, INSCRIPTA EN EL RPC EL 14/07/1998, CON No 5705, L II DE SA, BERUTI 2915, CABA (C1425BBI).",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "a43f2917-fd77-4875-9e93-48214318d1a7",
-   "titulo": "15% de descuento en tu compra del super pagando con Tarjeta de Crédito de Carrefour Banco",
-   "subtitulo": "Sin tope de reintegro",
-   "validText": "Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Noviembre",
-   "img": "carrefour-Credito.webp",
-   "pct": 15,
-   "dias": [
-    1,
-    3,
-    5,
-    6,
-    7
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Sin tope de reintegro · Comprando los días Lunes, Miércoles, Viernes, Sábado y Domingos de Noviembre · DESCUENTO EXCLUSIVO ABONANDO CON TARJETA DE CREDITO MASTERCARD DE CARREFOUR BANCO. VÁLIDO TODOS LOS LUNES, MIÉRCOLES, VIERNES, SÁBADOS Y DOMINGOS DE NOVIEMBRE 2026 PARA LAS COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. NO VÁLIDO EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI NI EN COMERCIANTE.CARREFOUR.COM.AR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO, PARA COMPRAS EN UN (1) PAGO, SIN TOPE, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; ENVASES;BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, RUTINI, SAN FELIPE. NICOLÁS CATENA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, RIBERA DEL CUARZO, MALBEC ARGENTINO, LEONCIO ARIZU, TERRAZA DE LOS ANDES, TRUMPETER, LA RURAL, RUTINI WINES, BODEGA 33 SUR, CATENA ZAPATA y GRUPO CLOS DE LOS 7 . NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE CARREFOUR. LA PROMOCIÓN NO APLICA A PAGOS A TRAVÉS DE BILL",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "41bd454d-0113-44ca-8848-c6950450ba95",
-   "titulo": "10% OFF Todos los Medios de Pago - EXCLUSIVO ONLINE",
-   "subtitulo": "Tope de descuento de $8000 por semana",
-   "validText": "Jueves de Noviembre",
-   "img": "carrefour-banco-2.webp",
-   "pct": 10,
-   "dias": [
-    4
-   ],
-   "tope": {
-    "m": 8000,
-    "p": "semana"
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de descuento de $8000 por semana · Jueves de Noviembre · DESCUENTO EXCLUSIVO PARA COMPRAS REALIZADAS EN 1 PAGO, ABONANDO CON CUALQUIER MEDIO DE PAGO. VÁLIDO TODOS LOS JUEVES DE NOVIEMBRE 2026 PARA LAS COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR. APLICABLE TANTO A COMPRAS CON ENTREGA INMEDIATA COMO A COMPRAS CON ENTREGA PROGRAMADA. NO VÁLIDO EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI NI EN COMERCIANTE.CARREFOUR.COM.AR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO, CON TOPE DE DESCUENTO DE $8.000 POR SEMANA, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. ACUMULABLE CON TODAS LAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; ENVASES; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, RUTINI, SAN FELIPE. NICOLÁS CATENA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, RIBERA DEL CUARZO, MALBEC ARGENTINO, LEONCIO ARIZU, TERRAZA DE LOS ANDES, TRUMPETER, LA RURAL, RUTINI WINES, BODEGA 33 SUR, CATENA ZAPATA y GRUPO CLOS DE LOS 7 . NO VÁLIDO PARA AQUELLOS PRODUCTOS CUYA LEYENDA INDIQUE QUE SON VENDIDOS Y ENTREGADOS DIRECTAMENTE POR EL DISTRIBUIDOR/FABRICANTE, A TRAVÉS DE LA PLATAFORMA MARKETPLACE DE CARREFOUR. NO APLICA EN OPERACIONES REALIZADAS CON DOS O MÁS MEDIOS DE PAGO COMBINADOS.",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "3977a7c8-b762-4f4e-977e-951ea7e552e2",
-   "titulo": "30% de descuento en 1 pago con tarjeta de debito y crédito clasica Visa, Mastercard y American Express Plus del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $20.000",
-   "validText": "Programando la entrega de tu pedido para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 30,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 20000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $20.000 · Programando la entrega de tu pedido para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA, MASTERCARD Y AMERICAN EXPRESS EMITIDAS POR EL BANCO PATAGONIA. 30% DE AHORRO CON TOPE DE $20.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL PATAGONIA SINGULAR. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VAL",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "1acbc880-25c3-4fc5-8368-79575f5229ef",
-   "titulo": "35% de descuento en un pago con tarjeta de debito y crédito Visa del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $25.000",
-   "validText": "Programando la entrega de tu pedido para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 35,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 25000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $25.000 · Programando la entrega de tu pedido para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON PLAN SUELDO COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. 35% DE AHORRO CON TOPE DE $25.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA SINGULAR. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBER",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "2d1fcead-f151-48b8-af6e-6a839c9dd8a5",
-   "titulo": "15% de descuento en 1 pago con tarjeta de debito y crédito clasica Visa, Mastercard y American Express del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $10.000",
-   "validText": "Programando la entrega para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 15,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 10000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $10.000 · Programando la entrega para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA, MASTERCARD Y AMERICAN EXPRESS EMITIDAS POR EL BANCO PATAGONIA. 15% DE AHORRO CON TOPE DE $10.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL PATAGONIA CLÁSICO. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, CATENA Z",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "2cee4dd0-913d-4f55-ba73-c220bde89c61",
-   "titulo": "20% de descuento en 1 pago con tarjeta de debito y crédito clasica Visa, Mastercard y American Express Plus del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $15.000",
-   "validText": "Programando la entrega de tu pedido para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 20,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 15000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $15.000 · Programando la entrega de tu pedido para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA, MASTERCARD Y AMERICAN EXPRESS EMITIDAS POR EL BANCO PATAGONIA. 20% DE AHORRO CON TOPE DE $15.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON CARTERA GENERAL PATAGONIA PLUS. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "2c523275-daa1-49f8-928f-5c76356e818f",
-   "titulo": "10% de descuento con Club LA NACION (Solo Entrega Inmediata)",
-   "subtitulo": "¡Sin Tope!",
-   "validText": "Martes a Domingo de Noviembre",
-   "img": "club_lanacion - 2.webp",
-   "pct": 10,
-   "dias": [
-    2,
-    3,
-    4,
-    5,
-    6,
-    7
-   ],
-   "tope": null,
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "¡Sin Tope! · Martes a Domingo de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES DE CLUB LA NACION. LAS PERSONAS QUE QUIERAN ACCEDER AL BENEFICIO DEBEN ESTAR REGISTRADAS AL PROGRAMA DE CLUB LA NACION AL MENOS 24 HORAS ANTES DEL COMIENZO DEL MISMO. VÁLIDO DE MARTES A DOMINGOS DE NOVIEMBRE 2026, INGRESANDO EL CUPÓN DE DESCUENTO OBTENIDO EN CLUB LA NACION. EXCLUSIVO PARA COMPRAS ONLINE EN CARREFOUR.COM.AR Y EN LA APP DE CARREFOUR UTILIZANDO EL SERVICIO DE “ENTREGA INMEDIATA” SUJETO A LA ZONA DE COBERTURA GEOGRÁFICA DE DICHO SERVICIO Y UNIDADES MÁXIMAS PERMITIDAS. NO VÁLIDO EN LAS TIENDAS HIPERMERCADOS CARREFOUR, CARREFOUR MARKET, CARREFOUR EXPRESS, CARREFOUR MAXI NI EN COMERCIANTE.CARREFOUR.COM.AR. EL DESCUENTO SE HARÁ EFECTIVO EN EL ACTO, SIN TOPE, EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. UN USO POR CLIENTE POR DÍA. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS, TELEFONÍA, FOTOGRAFÍA, INFORMÁTICA, IMAGEN, SONIDO, PRODUCTOS DE LAS SIGUIENTES BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, RUTINI, SAN FELIPE. NICOLÁS CATENA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, VALMONT, RIBERA DEL CUARZO, MALBEC ARGENTINO, LEONCIO ARIZU, TERRAZA DE LOS ANDES, TRUMPETER, LA RURAL, RUTINI WINES, BODEGA 33 SUR, CATENA ZAPATA y GRUPO CLOS DE LOS 7; LECHES INFANTILES Y MATERNIZADAS ETAPAS 1 Y 2, CARNICERÍA (CARNE VACUNA, POLLO, CERDO Y EMBUTIDOS) Y CONSERVADORAS DE CERVEZA. NO VÁLIDO PA",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
-  },
-  {
-   "fuente": "carrefour",
-   "super": [
-    "carrefour"
-   ],
-   "id": "f2fa4061-5101-430f-9795-2752df91cc44",
-   "titulo": "25% de descuento en un pago con tarjeta de debito y crédito Visa del Banco Patagonia",
-   "subtitulo": "Tope de devolución: $20.000",
-   "validText": "Programando la entrega de tu pedido para los días Miércoles de Noviembre",
-   "img": "patagonia.webp",
-   "pct": 25,
-   "dias": [
-    3
-   ],
-   "tope": {
-    "m": 20000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-11-01",
-    "hasta": "2026-12-01"
-   },
-   "formatos": [
-    "ecommerce"
-   ],
-   "online": "solo-online",
-   "texto": "Tope de devolución: $20.000 · Programando la entrega de tu pedido para los días Miércoles de Noviembre · DESCUENTO EXCLUSIVO PARA CLIENTES CON PLAN SUELDO COMPRANDO LOS DÍAS MIÉRCOLES CON TARJETA DE DÉBITO O PROGRAMANDO LA ENTREGA PARA LOS DÍAS MIÉRCOLES CON TARJETA DE CRÉDITO EN UN PAGO. VÁLIDO TODOS LOS MIÉRCOLES DE NOVIEMBRE 2026 PARA COMPRAS REALIZADAS EN WWW.CARREFOUR.COM.AR Y EN LA APP CARREFOUR. PROMOCIÓN VÁLIDA PARA TARJETA DE DÉBITO Y CRÉDITO VISA EMITIDAS POR EL BANCO PATAGONIA QUE COBREN SUS HABERES EN LA ENTIDAD. 25% DE AHORRO CON TOPE DE $20.000 POR MES Y POR CUENTA EN UN PAGO CON TARJETAS DE DÉBITO Y CRÉDITO DEL BANCO PATAGONIA EXCLUSIVO PARA CLIENTES CON PLAN SUELDO CARTERA PATAGONIA PLUS. EL IMPORTE BONIFICADO POR LAS COMPRAS EFECTUADAS CON TARJETAS DE CRÉDITO SERÁ ACREDITADO EN EL MISMO RESUMEN EN QUE INGRESE EL CONSUMO O EN EL INMEDIATO POSTERIOR. PARA COMPRAS CON TARJETAS DE DÉBITO, LAS BONIFICACIONES SE ACREDITARÁN EN LA CUENTA DE DÉBITO DENTRO DE LOS 10 DÍAS HÁBILES DE REALIZADA LA OPERACIÓN. EXCLUSIVO SOLO PARA CONSUMO FAMILIAR. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. QUEDAN EXCLUIDOS DEL DESCUENTO ELECTRODOMÉSTICOS Y TECNOLOGÍA; MOTOS, CUATRICICLOS, BICICLETAS MOTORIZADAS Y TRACTORES; CARNICERÍA: CARNE DE VACA, CERDO, POLLO, ACHURAS Y EMBUTIDOS; LECHES INFANTILES Y MATERNIZADAS ETAPA 1 Y 2; BODEGAS CHANDON, CASA DE HERRERO, LUCA BESO DE DANTE, NICO BY LUCA, ARAUCANA, BIRTH OF CABERNET, ALTALAND, ARUMA, CARO, CUCHILLO DE PALO, OJO DE BUEN CUBERO, V",
-   "url": "https://www.carrefour.com.ar/descuentos-bancarios"
   },
   {
    "fuente": "dia",
@@ -1574,10 +551,10 @@
    "min": 20000,
    "vigencia": {
     "desde": "2026-10-01",
-    "hasta": "2026-11-30"
+    "hasta": "2026-12-31"
    },
    "online": null,
-   "texto": "BENEFICIO DE ALCANCE NACIONAL, VÁLIDO LOS DÍAS JUEVES COMPRENDIDOS DESDE EL 01/10/2026 HASTA EL 30/11/2026. LA PROMOCIÓN CONSISTE EN UN 15% (QUINCE POR CIENTO) DE REINTEGRO PAGANDO CON TARJETA PREPAGA VISA DE PERSONAL PAY (FÍSICA O VIRTUAL), CÓDIGO QR, NFC Y/O CUALQUIER OTRO MEDIO DE PAGO HABILITADO POR PERSONAL PAY EN LA BILLETERA DIGITAL, SIN TOPE DE REINTEGRO, CON UN MÍNIMO DE COMPRA DE $20.000 (PESOS VEINTE MIL), MÁXIMO UNA TRANSACCIÓN POR JUEVES POR USUARIO. EL REINTEGRO SERÁ APLICADO EN LA BILLETERA DENTRO DE LAS 72HS DE REALIZADA LA OPERACIÓN. EXCLUSIVO EN TIENDAS FÍSICAS Y EL SITIO WEB WWW.DIAONLINE.COM.AR . PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN HTTPS://WWW.PERSONALPAY.COM.AR/. MICRO SISTEMAS S.A SE LIMITA A OFRECER SERVICIOS DE PAGO Y NO SE ENCUENTRA AUTORIZADA A OPERAR COMO ENTIDAD FINANCIERA POR EL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA. LOS FONDOS DEPOSITADOS EN CUENTAS DE PAGO NO CONSTITUYEN DEPÓSITOS EN UNA ENTIDAD FINANCIERA, NI CUENTAN CON NINGUNA DE LAS GARANTÍAS QUE TALES DEPÓSITOS PUEDEN GOZAR DE ACUERDO CON LA LEGISLACIÓN Y REGLAMENTACIÓN APLICABLES EN MATERIA DE DEPÓSITOS EN ENTIDADES FINANCIERAS. A DIA ARGENTINA S.A., JUAN FRANCISCO SEGUÍ 4646 DE LA CIUDAD AUTÓNOMA DE BUENOS AIRES , REPÚBLICA ARGENTINA, CUIT N° 30-68584975-1. MICRO SISTEMAS S.A., GENERAL HORNOS 690 CABA, CUIT: 30-57297583-1.",
+   "texto": "BENEFICIO DE ALCANCE NACIONAL, VÁLIDO LOS DÍAS JUEVES COMPRENDIDOS DESDE EL 01/10/2026 HASTA EL 31/12/2026. LA PROMOCIÓN CONSISTE EN UN 15% (QUINCE POR CIENTO) DE REINTEGRO PAGANDO CON TARJETA PREPAGA VISA DE PERSONAL PAY (FÍSICA O VIRTUAL), CÓDIGO QR, NFC Y/O CUALQUIER OTRO MEDIO DE PAGO HABILITADO POR PERSONAL PAY EN LA BILLETERA DIGITAL, SIN TOPE DE REINTEGRO, CON UN MÍNIMO DE COMPRA DE $20.000 (PESOS VEINTE MIL), MÁXIMO UNA TRANSACCIÓN POR JUEVES POR USUARIO. EL REINTEGRO SERÁ APLICADO EN LA BILLETERA DENTRO DE LAS 72HS DE REALIZADA LA OPERACIÓN. EXCLUSIVO EN TIENDAS FÍSICAS Y EL SITIO WEB WWW.DIAONLINE.COM.AR . PARA MÁS INFORMACIÓN Y CONDICIONES O LIMITACIONES APLICABLES, CONSULTE EN HTTPS://WWW.PERSONALPAY.COM.AR/. MICRO SISTEMAS S.A SE LIMITA A OFRECER SERVICIOS DE PAGO Y NO SE ENCUENTRA AUTORIZADA A OPERAR COMO ENTIDAD FINANCIERA POR EL BANCO CENTRAL DE LA REPÚBLICA ARGENTINA. LOS FONDOS DEPOSITADOS EN CUENTAS DE PAGO NO CONSTITUYEN DEPÓSITOS EN UNA ENTIDAD FINANCIERA, NI CUENTAN CON NINGUNA DE LAS GARANTÍAS QUE TALES DEPÓSITOS PUEDEN GOZAR DE ACUERDO CON LA LEGISLACIÓN Y REGLAMENTACIÓN APLICABLES EN MATERIA DE DEPÓSITOS EN ENTIDADES FINANCIERAS. A DIA ARGENTINA S.A., JUAN FRANCISCO SEGUÍ 4646 DE LA CIUDAD AUTÓNOMA DE BUENOS AIRES , REPÚBLICA ARGENTINA, CUIT N° 30-68584975-1. MICRO SISTEMAS S.A., GENERAL HORNOS 690 CABA, CUIT: 30-57297583-1.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1625,11 +602,11 @@
    "tope": "desconocido",
    "min": null,
    "vigencia": {
-    "desde": "2026-11-02",
-    "hasta": "2026-11-30"
+    "desde": "2026-12-01",
+    "hasta": "2026-12-13"
    },
    "online": null,
-   "texto": "ONLINE: CAMPAÑA NÚMERO 13963481. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 02/11/2026 00:01 AL 30/11/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 20000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 10% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUENTO DEL BENEFICIO ES DE $ 1999999 POR USUARIO DE MERCADO PAGO, CON UN PAGO MÍNIMO DE $ 20000. ESTA CAMPAÑA NO SE APLICA A PRODUCTOS 1P (VENDIDOS POR MERCADO LIBRE). DESCUENTO NO CUMULATIVO CON OTRAS PROMOCIONES Y/O BENEFICIOS VIGENTES EN LOS COMERCIOS. MERCADO PAGO NO ES UNA INSTITUCIÓN FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON INGRESOS GARANTIZADOS. MERCADOLIBRE S.R.L. ARIAS 3751 PISO 7MO, 1430 CIUDAD AUTÓNOMA DE BUENOS AIRES, ARGENTINA. QR: CAMPAÑA NÚMERO 13963403. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 02/11/2026 00:01 AL 30/11/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 900000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO.",
+   "texto": "MIÉRCOLES 02 Y 09 DE DICIEMBRE: QR: CAMPAÑA NÚMERO 14879628. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 01/12/2026 00:01 AL 13/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 400000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAGO”) EN LAS APPS DE MERCADO PAGO. EL BENEFICIO CONSISTE EN 10% EN PRODUCTOS O SERVICIOS SELECCIONADOS, EL LÍMITE DE DESCUENTO DEL BENEFICIO ES DE $ 1999999 POR USUARIO DE MERCADO PAGO, CON UN PAGO MÍNIMO DE $ 20000. ESTA CAMPAÑA NO SE APLICA A PRODUCTOS 1P (VENDIDOS POR MERCADO LIBRE). DESCUENTO NO CUMULATIVO CON OTRAS PROMOCIONES Y/O BENEFICIOS VIGENTES EN LOS COMERCIOS. MERCADO PAGO NO ES UNA INSTITUCIÓN FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON INGRESOS GARANTIZADOS. MERCADOLIBRE S.R.L. ARIAS 3751 PISO 7MO, 1430 CIUDAD AUTÓNOMA DE BUENOS AIRES, ARGENTINA. ONLINE: CAMPAÑA NÚMERO 14880656. BENEFICIO VÁLIDO EN MERCADO PAGO DE ARGENTINA (I) DEL 01/12/2026 00:01 AL 13/12/2026 23:59, INCLUYENDO AMBAS FECHAS; O (II) MIENTRAS DURE EL STOCK DE CUPONES; O (III) HASTA ALCANZAR LA CANTIDAD DE $ 20000000 EN DESCUENTOS CONCEDIDOS A LOS USUARIOS, LO QUE SUCEDA PRIMERO, PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE GESTIÓN DE PAGOS DE MERCADO PAGO, OPERADO POR MERCADOPAGO.COM REPRESENTACIONES LTDA. (“MERCADO PAG",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1653,10 +630,10 @@
    "min": null,
    "vigencia": {
     "desde": "2026-10-01",
-    "hasta": "2026-11-30"
+    "hasta": "2026-12-31"
    },
    "online": null,
-   "texto": "CARTERA DE CONSUMO. LA PRESENTE ACCIÓN PROMOCIONAL ES ORGANIZADA POR BANCO DEL SOL S.A., CUIT N° 30-67793756-0, CON DOMICILIO EN AV. LEANDRO N. ALEM 1058, PB, CIUDAD AUTÓNOMA DE BUENOS AIRES (EN ADELANTE, EL \"BANCO\" O \"BDS\", INDISTINTAMENTE). PROMOCIÓN VÁLIDA PARA CLIENTES DE BDS QUE SE ENCUENTREN REGISTRADOS EN LA APLICACIÓN DEL BANCO Y QUE REALICEN COMPRAS CON LA TARJETA DE DÉBITO VISA EMITIDA POR EL BANCO. VÁLIDA TODOS LOS MARTES, DESDE EL 01/10/2026 HASTA EL 30/11/2026, AMBAS FECHAS INCLUSIVE (EN ADELANTE, EL “PLAZO”). APLICABLE EXCLUSIVAMENTE EN TODAS LAS SUCURSALES DE SUPERMERCADO DIA DE LA REPÚBLICA ARGENTINA, ASÍ COMO TAMBIÉN EN SU TIENDA ONLINE: DIAONLINE.SUPERMERCADOSDIA.COM.AR. EL BENEFICIO CONSISTIRÁ EN UN 25% (VEINTICINCO POR CIENTO) DE REINTEGRO, CON UN TOPE DE $10.000 (PESOS DIEZ MIL) POR CLIENTE POR MES CALENDARIO, SOBRE EL MONTO DE LAS COMPRAS EFECTUADAS. EL REINTEGRO SERÁ ACREDITADO DENTRO DE LOS 10 (DIEZ) DÍAS CORRIDOS POSTERIORES A LA FECHA DE LA COMPRA EN LA CUENTA ASOCIADA. EJEMPLO: PARA UNA COMPRA DE $40.000 (PESOS CUARENTA MIL), EL CLIENTE RECIBIRÁ UN REINTEGRO DE $10.000 (PESOS DIEZ MIL). LA PROMOCIÓN NO ES ACUMULABLE CON OTROS BENEFICIOS Y/O PROMOCIONES VIGENTES. NO APLICA SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS GUBERNAMENTALES. QUEDAN EXCLUIDOS LOS CLIENTES CUYAS CUENTAS SE ENCUENTREN EN MORA Y/O BLOQUEADAS POR CUALQUIER MOTIVO AL MOMENTO DE LA TRANSACCIÓN. LA PROMOCIÓN NO APLICA A PAGOS REALIZADOS A TRAVÉS DE BILLETERAS VIRTUALES, PLATAFORMAS O PORT",
+   "texto": "CARTERA DE CONSUMO. LA PRESENTE ACCIÓN PROMOCIONAL ES ORGANIZADA POR BANCO DEL SOL S.A., CUIT N° 30-67793756-0, CON DOMICILIO EN AV. LEANDRO N. ALEM 1058, PB, CIUDAD AUTÓNOMA DE BUENOS AIRES (EN ADELANTE, EL \"BANCO\" O \"BDS\", INDISTINTAMENTE). PROMOCIÓN VÁLIDA PARA CLIENTES DE BDS QUE SE ENCUENTREN REGISTRADOS EN LA APLICACIÓN DEL BANCO Y QUE REALICEN COMPRAS CON LA TARJETA DE DÉBITO VISA EMITIDA POR EL BANCO. VÁLIDA TODOS LOS MARTES, DESDE EL 01/10/2026 HASTA EL 31/12/2026, AMBAS FECHAS INCLUSIVE (EN ADELANTE, EL “PLAZO”). APLICABLE EXCLUSIVAMENTE EN TODAS LAS SUCURSALES DE SUPERMERCADO DIA DE LA REPÚBLICA ARGENTINA, ASÍ COMO TAMBIÉN EN SU TIENDA ONLINE: DIAONLINE.SUPERMERCADOSDIA.COM.AR. EL BENEFICIO CONSISTIRÁ EN UN 25% (VEINTICINCO POR CIENTO) DE REINTEGRO, CON UN TOPE DE $10.000 (PESOS DIEZ MIL) POR CLIENTE POR MES CALENDARIO, SOBRE EL MONTO DE LAS COMPRAS EFECTUADAS. EL REINTEGRO SERÁ ACREDITADO DENTRO DE LOS 10 (DIEZ) DÍAS CORRIDOS POSTERIORES A LA FECHA DE LA COMPRA EN LA CUENTA ASOCIADA. EJEMPLO: PARA UNA COMPRA DE $40.000 (PESOS CUARENTA MIL), EL CLIENTE RECIBIRÁ UN REINTEGRO DE $10.000 (PESOS DIEZ MIL). LA PROMOCIÓN NO ES ACUMULABLE CON OTROS BENEFICIOS Y/O PROMOCIONES VIGENTES. NO APLICA SOBRE PRODUCTOS INCLUIDOS EN PROGRAMAS GUBERNAMENTALES. QUEDAN EXCLUIDOS LOS CLIENTES CUYAS CUENTAS SE ENCUENTREN EN MORA Y/O BLOQUEADAS POR CUALQUIER MOTIVO AL MOMENTO DE LA TRANSACCIÓN. LA PROMOCIÓN NO APLICA A PAGOS REALIZADOS A TRAVÉS DE BILLETERAS VIRTUALES, PLATAFORMAS O PORT",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1680,7 +657,7 @@
    "min": null,
    "vigencia": null,
    "online": null,
-   "texto": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
+   "texto": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1704,7 +681,7 @@
    "min": null,
    "vigencia": null,
    "online": null,
-   "texto": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
+   "texto": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1728,7 +705,7 @@
    "min": null,
    "vigencia": null,
    "online": null,
-   "texto": "PROMOCIÓN VÁLIDA LOS MARTES DEL MES DE NOVIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA ¨PROMO SUPERMERCADO NX”; APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
+   "texto": "PROMOCIÓN VÁLIDA LOS DÍAS MARTES DE LOS MESES DE NOVIEMBRE Y DICIEMBRE DE 2026, O HASTA AGOTAR UN STOCK TOTAL DE 80.000 REINTEGROS, LO QUE OCURRA PRIMERO. EL BENEFICIO CONSISTE EN UN REINTEGRO (CASHBACK) PARA LAS COMPRAS REALIZADAS CON TARJETA DE CRÉDITO NARANJAX Y TARJETA DE DÉBITO VISA NARANJAX EN TODOS LOS COMERCIOS ADHERIDOS A LA 'PROMO SUPERMERCADO NX', APLICANDO EL SIGUIENTE DESCUENTO Y TOPE SEGÚN EL PLAN DEL USUARIO: (1) PLAN INICIAL: 20% DE DESCUENTO CON TOPE DE $3.000 POR SEMANA. (2) PLAN TURBO: 25% DE DESCUENTO CON TOPE DE $9.500 POR SEMANA. (3) PLAN ÉPICO: 30% DE DESCUENTO CON TOPE DE $12.000 POR SEMANA. EL MONTO REINTEGRADO SE ACREDITARÁ ÚNICAMENTE EN TU CUENTA NARANJA X DENTRO DE LOS 10 DÍAS POSTERIORES A LA FECHA DE LA COMPRA. ESTA PROMOCIÓN ES VÁLIDA SOLO EN LOS COMERCIOS ADHERIDOS Y NO APLICA PARA COMPRAS REALIZADAS CON NARANJA VISA, NARANJA MASTERCARD, NARANJA AMEX, NI PARA TRANSACCIONES EFECTUADAS EN AGRUPADORES Y BILLETERAS VIRTUALES QUE NO SEAN NARANJA X. NARANJA X SE RESERVA EL DERECHO DE SUSPENDER O MODIFICAR LA PROMOCIÓN POR CAUSAS DE FUERZA MAYOR, NOTIFICÁNDOLO A TRAVÉS DE LA APLICACIÓN NARANJA X. LA CUENTA NARANJA X ES ADMINISTRADA POR NARANJA DIGITAL COMPAÑÍA FINANCIERA S.A.U., CUIT 30-71663964-5, TTE. GRAL. JUAN D. PERÓN 430, PISO 19, CABA. LA TARJETA DE CRÉDITO NARANJA X ES EMITIDA POR TARJETA NARANJA S.A.U., CUIT 30-68537634-9, LA TABLADA 451, CIUDAD DE CÓRDOBA.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1799,84 +776,6 @@
    "super": [
     "dia"
    ],
-   "titulo": "Sidecreer BLACK",
-   "bancos": [
-    "Sidecreer"
-   ],
-   "pct": 25,
-   "dias": [
-    7
-   ],
-   "tope": {
-    "m": 5000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-07-01",
-    "hasta": "2026-11-30"
-   },
-   "online": "solo-presencial",
-   "texto": "PROMOCIÓN PRODUCTO SIDECREER BLACK - DOMINGOS EN “TIENDAS DÍA” DE LA PROVINCIA DE ENTRE RÍOS – DE 2 A 3 CUOTAS SIN INTERÉS, MÁS 25% DE DESCUENTO (CON TOPE DE $5.000,00). SÓLO PARA CLIENTES QUE AL MOMENTO DE OPERAR SE ENCUENTREN AL DÍA CON SUS PRODUCTOS, SIN MOROSIDAD, CON LÍMITE DE COMPRA SUFICIENTE, EN TANTO SU SITUACIÓN DE REVISTA LABORAL/ADMINISTRATIVA RESULTE ADECUADA AL RESTO DE LAS CONDICIONES DE LA OPERATORIA. CARTERA: CONSUMO FAMILIAR. VIGENCIA Y CONDICIONES: ÚNICAMENTE LOS DÍAS “DOMINGO” QUE TRANSCURRAN DEL 01/07/2026 AL 30/11/2026, AMBAS FECHAS INCLUSIVE; EN PROVINCIA DE ENTRE RÍOS, REPÚBLICA ARGENTINA; EMPLEANDO TARJETAS SIDECREER BLACK COMO MEDIOS DE PAGO. TIPO DE PLAN ADMITIDO: PLAN 9. CANTIDAD DE CUOTAS ACEPTADAS: SOLO 2 O 3. ALCANCE Y MODALIDAD DEL DESCUENTO. TOPE: 25% SOBRE EL MONTO TOTAL DE LA AUTORIZACIÓN, VÍA REINTEGRO, QUE SE REFLEJARÁ EN LOS RESÚMENES QUE CONTENGAN LAS CUOTAS EN QUE SE HUBIERA PACTADO LA OPERACIÓN, EN RELACIÓN AL VALOR DE CADA CUOTA LIQUIDADA, CON UN TOPE DE PESOS CINCO MIL ($5.000,00) POR TRANSACCIÓN. EL DESCUENTO SERÁ ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS QUE OFREZCA POR SU CUENTA Y CARGO DIA ARGENTINA S.A., Y SERÁ ABIERTO PARA TODOS LOS PRODUCTOS OFRECIDOS EN SUS TIENDAS, SEGÚN SU EXCLUSIVO CRITERIO. TIENDAS DÍA ADHERIDAS: SOLO LAS LOCALIZADAS EN LA PROVINCIA DE ENTRE RÍOS. EXCLUSIONES: LAS OPERACIONES REALIZADAS CON TARJETAS SIDECREER CLÁSICA/COMÚN, SIDECREER VERDE, SIDECREER PLATINUM, SIDECREER CABAL (BIN 604216) Y DISCOVER",
-   "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
-  },
-  {
-   "fuente": "dia",
-   "super": [
-    "dia"
-   ],
-   "titulo": "Sidecreer PLATINUM",
-   "bancos": [
-    "Sidecreer"
-   ],
-   "pct": 20,
-   "dias": [
-    7
-   ],
-   "tope": {
-    "m": 3000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-07-01",
-    "hasta": "2026-11-30"
-   },
-   "online": "solo-presencial",
-   "texto": "SIDECREER PLATINUM PROMOCIÓN PRODUCTO SIDECREER PLATINUM - DOMINGOS EN “TIENDAS DÍA” DE LA PROVINCIA DE ENTRE RÍOS – DE 2 A 3 CUOTAS SIN INTERÉS, MÁS 20% DE DESCUENTO (CON TOPE DE $3.000,00). SÓLO PARA CLIENTES QUE AL MOMENTO DE OPERAR SE ENCUENTREN AL DÍA CON SUS PRODUCTOS, SIN MOROSIDAD, CON LÍMITE DE COMPRA SUFICIENTE, EN TANTO SU SITUACIÓN DE REVISTA LABORAL/ADMINISTRATIVA RESULTE ADECUADA AL RESTO DE LAS CONDICIONES DE LA OPERATORIA. CARTERA: CONSUMO FAMILIAR. VIGENCIA Y CONDICIONES: ÚNICAMENTE LOS DÍAS “DOMINGO” QUE TRANSCURRAN DEL 01/07/2026 AL 30/11/2026, AMBAS FECHAS INCLUSIVE; EN PROVINCIA DE ENTRE RÍOS, REPÚBLICA ARGENTINA; EMPLEANDO TARJETAS SIDECREER PLATINUM COMO MEDIOS DE PAGO. TIPO DE PLAN ADMITIDO: PLAN 9. CANTIDAD DE CUOTAS ACEPTADAS: SOLO 2 O 3. ALCANCE Y MODALIDAD DEL DESCUENTO. TOPE: 20% SOBRE EL MONTO TOTAL DE LA AUTORIZACIÓN, VÍA REINTEGRO, QUE SE REFLEJARÁ EN LOS RESÚMENES QUE CONTENGAN LAS CUOTAS EN QUE SE HUBIERA PACTADO LA OPERACIÓN, EN RELACIÓN AL VALOR DE CADA CUOTA LIQUIDADA, CON UN TOPE DE PESOS TRES MIL ($3.000,00) POR TRANSACCIÓN. EL DESCUENTO SERÁ ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS QUE OFREZCA POR SU CUENTA Y CARGO DIA ARGENTINA S.A., Y SERÁ ABIERTO PARA TODOS LOS PRODUCTOS OFRECIDOS EN SUS TIENDAS, SEGÚN SU EXCLUSIVO CRITERIO. TIENDAS DÍA ADHERIDAS: SOLO LAS LOCALIZADAS EN LA PROVINCIA DE ENTRE RÍOS. EXCLUSIONES: LAS OPERACIONES REALIZADAS CON TARJETAS SIDECREER CLÁSICA/COMÚN, SIDECREER VERDE, SIDECREER CABAL (BIN 604216) Y DISC",
-   "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
-  },
-  {
-   "fuente": "dia",
-   "super": [
-    "dia"
-   ],
-   "titulo": "Sidecreer 10% VERDE",
-   "bancos": [
-    "Sidecreer"
-   ],
-   "pct": 10,
-   "dias": [
-    7
-   ],
-   "tope": {
-    "m": 2000,
-    "p": null
-   },
-   "min": null,
-   "vigencia": {
-    "desde": "2026-07-01",
-    "hasta": "2026-11-30"
-   },
-   "online": "solo-presencial",
-   "texto": "SIDECREER VERDE PROMOCIÓN PRODUCTOS SIDECREER VERDE Y SIDECREER COMÚN/CLÁSICA - DOMINGOS EN “TIENDAS DÍA” DE LA PROVINCIA DE ENTRE RÍOS – DE 2 A 3 CUOTAS SIN INTERÉS, MÁS 10% DE DESCUENTO (CON TOPE DE $2.000,00). SÓLO PARA CLIENTES QUE AL MOMENTO DE OPERAR SE ENCUENTREN AL DÍA CON SUS PRODUCTOS, SIN MOROSIDAD, CON LÍMITE DE COMPRA SUFICIENTE, EN TANTO SU SITUACIÓN DE REVISTA LABORAL/ADMINISTRATIVA RESULTE ADECUADA AL RESTO DE LAS CONDICIONES DE LA OPERATORIA. CARTERA: CONSUMO FAMILIAR. VIGENCIA Y CONDICIONES: ÚNICAMENTE LOS DÍAS “DOMINGO” QUE TRANSCURRAN DEL 01/07/2026 AL 30/11/2026, AMBAS FECHAS INCLUSIVE; EN PROVINCIA DE ENTRE RÍOS, REPÚBLICA ARGENTINA; EMPLEANDO TARJETAS SIDECREER COMUNES/CLÁSICAS Y SIDECREER VERDE. TIPO DE PLAN ADMITIDO: PLAN 9. CANTIDAD DE CUOTAS ACEPTADAS: SOLO 2 O 3. ALCANCE Y MODALIDAD DEL DESCUENTO. TOPE: 10% SOBRE EL MONTO TOTAL DE LA AUTORIZACIÓN, VÍA REINTEGRO, QUE SE REFLEJARÁ EN LOS RESÚMENES QUE CONTENGAN LAS CUOTAS EN QUE SE HUBIERA PACTADO LA OPERACIÓN, EN RELACIÓN AL VALOR DE CADA CUOTA LIQUIDADA, CON UN TOPE DE PESOS DOS MIL ($2.000,00) POR TRANSACCIÓN. EL DESCUENTO SERÁ ACUMULABLE CON OTRAS PROMOCIONES Y/O DESCUENTOS QUE OFREZCA POR SU CUENTA Y CARGO DIA ARGENTINA S.A., Y SERÁ ABIERTO PARA TODOS LOS PRODUCTOS OFRECIDOS EN SUS TIENDAS, SEGÚN SU EXCLUSIVO CRITERIO. TIENDAS DÍA ADHERIDAS: SOLO LAS LOCALIZADAS EN LA PROVINCIA DE ENTRE RÍOS. EXCLUSIONES: LAS OPERACIONES REALIZADAS CON TARJETAS SIDECREER CABAL (BIN 604216), LAS OPERACIONES REALI",
-   "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
-  },
-  {
-   "fuente": "dia",
-   "super": [
-    "dia"
-   ],
    "titulo": "Ciudadania Portena",
    "bancos": [
     "Tarjeta BA"
@@ -1890,10 +789,10 @@
    "min": null,
    "vigencia": {
     "desde": "2026-01-01",
-    "hasta": "2026-11-30"
+    "hasta": "2026-12-31"
    },
    "online": "solo-presencial",
-   "texto": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 30/11/2026 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRESENTE PROMOCIÓN ES ACUMULABLE CON OTRAS OFERTAS VIGENTES, INCLUYE TODOS LOS PRODUCTOS PERMITIDOS POR EL PROGRAMA CIUDADANÍA PORTEÑA. NO APLICA PARA PAGOS REALIZADOS POR VÍA QR. PROMOCIÓN CORRESPONDIENTE A LA CARTERA DE CONSUMO.",
+   "texto": "PROMOCIÓN VIGENTE DESDE EL 01/01/2026 AL 31/12/2026 INCLUSIVE EN LOS SUPERMERCADOS DIA DE LA CIUDAD AUTONÓMA DE BUENOS AIRES PARA COMPRAS REALIZADAS LOS DÍAS LUNES Y JUEVES. VÁLIDA PARA TARJETA PRECARGADA SOCIAL PERTENECIENTE AL PROGRAMA CIUDADANÍA PORTEÑA DEL GOBIERNO DE LA CIUDAD DE BUENOS AIRES. SE OTORGARÁ 15% DE REINTEGRO POR EL TOTAL DE LA COMPRA SIN TOPE DE REINTEGRO. EL REINTEGRO SE REALIZARÁ EN LA TARJETA DENTRO DE LOS SIGUIENTES 10 DÍAS HÁBILES. SERÁ CONDICIÓN ESENCIAL, AL MOMENTO DE EFECTUAR EL REINTEGRO, QUE LA TARJETA SE ENCUENTRE VIGENTE Y EN ESTADO DE CUMPLIMIENTO NORMAL. LA PRESENTE PROMOCIÓN ES ACUMULABLE CON OTRAS OFERTAS VIGENTES, INCLUYE TODOS LOS PRODUCTOS PERMITIDOS POR EL PROGRAMA CIUDADANÍA PORTEÑA. NO APLICA PARA PAGOS REALIZADOS POR VÍA QR. PROMOCIÓN CORRESPONDIENTE A LA CARTERA DE CONSUMO.",
    "url": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones"
   },
   {
@@ -1926,16 +825,36 @@
    "super": [
     "coto"
    ],
+   "id": "437",
+   "icono": "logo_ciudad1.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco",
+   "observacion": "Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "ciudad1 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": {
+    "m": 30000,
+    "p": null
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
    "id": "527",
    "icono": "logo_visa1.png",
    "descripcion": "Exclusivo en sucursales. En compras presenciales pagando desde tu celular CON VISA DÉBITO NFC con Bancos seleccionados.",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Jueves",
+   "diasTexto": "",
    "titulo": "visa1 30%",
    "pct": 30,
-   "dias": [
-    4
-   ],
+   "dias": [],
    "tope": null,
    "min": null,
    "online": "solo-presencial",
@@ -1947,7 +866,189 @@
    "super": [
     "coto"
    ],
-   "id": "437",
+   "id": "542",
+   "icono": "logo_beneficios_anses.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "De Lunes a Jueves",
+   "titulo": "beneficios_anses 10%",
+   "pct": 10,
+   "dias": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "544",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "433",
+   "icono": "logo_beneficios_anses.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "beneficios_anses 10%",
+   "pct": 10,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "444",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "571",
+   "icono": "logo_comunidad.png",
+   "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "Miercoles",
+   "titulo": "comunidad 15%",
+   "pct": 15,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "453",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "458",
+   "icono": "logo_jubiladosypensionados.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+   "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "jubiladosypensionados 15%",
+   "pct": 15,
+   "dias": [],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "543",
+   "icono": "logo_modo.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
+   "observacion": "Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "modo 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "460",
+   "icono": "logo_modo.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
+   "observacion": "Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "",
+   "titulo": "modo 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "546",
    "icono": "logo_ciudad1.png",
    "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Ciudad con tarjetas de crédito del banco",
    "observacion": "Tope de reintegro $30.000. Aplican exclusiones. Ver legales.",
@@ -1971,20 +1072,18 @@
    "super": [
     "coto"
    ],
-   "id": "444",
-   "icono": "logo_columbia_1.png",
-   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Jueves",
-   "titulo": "columbia_1 30%",
-   "pct": 30,
-   "dias": [
-    4
-   ],
+   "id": "459",
+   "icono": "logo_mercadopago.png",
+   "descripcion": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "mercadopago 25%",
+   "pct": 25,
+   "dias": [],
    "tope": null,
    "min": null,
    "online": "solo-presencial",
-   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "texto": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app Sin tope de reintegro. Aplican exclusiones. Ver legal.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -1992,41 +1091,18 @@
    "super": [
     "coto"
    ],
-   "id": "453",
-   "icono": "logo_icbc_1.png",
-   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Jueves",
-   "titulo": "icbc_1 20%",
-   "pct": 20,
-   "dias": [
-    4
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "458",
-   "icono": "logo_jubiladosypensionados.png",
-   "descripcion": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
-   "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Jueves",
-   "titulo": "jubiladosypensionados 15%",
+   "id": "467",
+   "icono": "logo_comunidad.png",
+   "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "",
+   "titulo": "comunidad 15%",
    "pct": 15,
-   "dias": [
-    4
-   ],
+   "dias": [],
    "tope": "desconocido",
    "min": null,
    "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2034,28 +1110,7 @@
    "super": [
     "coto"
    ],
-   "id": "460",
-   "icono": "logo_modo.png",
-   "descripcion": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO",
-   "observacion": "Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
-   "diasTexto": "Martes",
-   "titulo": "modo 25%",
-   "pct": 25,
-   "dias": [
-    2
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. Pagando con QR desde la app de tu banco o app MODO Sin tope de reintegro. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "459",
+   "id": "565",
    "icono": "logo_mercadopago.png",
    "descripcion": "Exclusivo en sucursales. Utilizando todos los medios de pago dentro de la app",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
@@ -2076,20 +1131,20 @@
    "super": [
     "coto"
    ],
-   "id": "467",
-   "icono": "logo_comunidad.png",
-   "descripcion": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
-   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
-   "diasTexto": "Miercoles",
-   "titulo": "comunidad 15%",
-   "pct": 15,
+   "id": "551",
+   "icono": "logo_credicoop.png",
+   "descripcion": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "diasTexto": "Martes",
+   "titulo": "credicoop 30%",
+   "pct": 30,
    "dias": [
-    3
+    2
    ],
-   "tope": "desconocido",
+   "tope": null,
    "min": null,
    "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "texto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO. Sin tope de reintegro. Aplican exclusiones. Ver legal",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2101,12 +1156,10 @@
    "icono": "logo_supervielle2.png",
    "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Supervielle con tarjetas de débito y crédito del banco",
    "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
-   "diasTexto": "Martes",
+   "diasTexto": "",
    "titulo": "supervielle2 30%",
    "pct": 30,
-   "dias": [
-    2
-   ],
+   "dias": [],
    "tope": null,
    "min": null,
    "online": "solo-presencial",
@@ -2137,20 +1190,20 @@
    "super": [
     "coto"
    ],
-   "id": "448",
-   "icono": "logo_credicoop.png",
-   "descripcion": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
-   "diasTexto": "Martes",
-   "titulo": "credicoop 30%",
-   "pct": 30,
+   "id": "550",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
    "dias": [
-    2
+    4
    ],
    "tope": null,
    "min": null,
    "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO. Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "texto": "Exclusivo en sucursales. En un pago con tarjetas de Visa débito. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2158,7 +1211,7 @@
    "super": [
     "coto"
    ],
-   "id": "443",
+   "id": "553",
    "icono": "logo_columbia_1.png",
    "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco",
    "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
@@ -2179,7 +1232,47 @@
    "super": [
     "coto"
    ],
-   "id": "446",
+   "id": "562",
+   "icono": "logo_jubiladosypensionados.png",
+   "descripcion": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI",
+   "observacion": "Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Jueves",
+   "titulo": "jubiladosypensionados 15%",
+   "pct": 15,
+   "dias": [
+    4
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. En un pago con todos los medios de pago, presentando DNI Para todos los jubilados y pensionados, en un pago con todos los medios de pago presentando DNI. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "448",
+   "icono": "logo_credicoop.png",
+   "descripcion": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "diasTexto": "",
+   "titulo": "credicoop 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Abonando con tarjetas de débito y crédito Cabal y crédito Visa Credicoop exclusivo desde APP BANCA CREDICOOP con MODO. Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "555",
    "icono": "logo_comafi2.png",
    "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco",
    "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
@@ -2200,7 +1293,67 @@
    "super": [
     "coto"
    ],
-   "id": "476",
+   "id": "443",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco",
+   "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Columbia con tarjetas de débito y crédito del banco Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "566",
+   "icono": "logo_ciudadania_portena.png",
+   "descripcion": "Exclusivo en sucursales. Programa ciudadanía porteña",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes y Jueves",
+   "titulo": "ciudadania_portena 15%",
+   "pct": 15,
+   "dias": [
+    2,
+    4
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Programa ciudadanía porteña Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "446",
+   "icono": "logo_comafi2.png",
+   "descripcion": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco",
+   "observacion": "Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "diasTexto": "",
+   "titulo": "comafi2 35%",
+   "pct": 35,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "Exclusivo en sucursales. Pagando con MODO desde la app de Comafi con tarjetas de débito y crédito del banco Sin tope de reintegro. No acumula con promo Modo martes. Aplica para compras presenciales en un pago, en los productos sin oferta. Aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "580",
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
@@ -2224,7 +1377,29 @@
    "super": [
     "coto"
    ],
-   "id": "474",
+   "id": "476",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "diasTexto": "",
+   "titulo": "naranjax2 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": {
+    "m": 12000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "578",
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
@@ -2248,7 +1423,29 @@
    "super": [
     "coto"
    ],
-   "id": "472",
+   "id": "474",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "diasTexto": "",
+   "titulo": "naranjax2 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": {
+    "m": 9500,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-presencial",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "576",
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
@@ -2272,23 +1469,21 @@
    "super": [
     "coto"
    ],
-   "id": "433",
-   "icono": "logo_beneficios_anses.png",
-   "descripcion": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito.",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "De Lunes a Jueves",
-   "titulo": "beneficios_anses 10%",
-   "pct": 10,
-   "dias": [
-    1,
-    2,
-    3,
-    4
-   ],
-   "tope": null,
+   "id": "472",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "diasTexto": "",
+   "titulo": "naranjax2 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": {
+    "m": 3000,
+    "p": "semana"
+   },
    "min": null,
    "online": "solo-presencial",
-   "texto": "Exclusivo en sucursales. En un pago con tarjetas de crédito y débito. Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2319,13 +1514,10 @@
    "icono": "logo_ciudadania_portena.png",
    "descripcion": "Exclusivo en sucursales. Programa ciudadanía porteña",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Martes y Jueves",
+   "diasTexto": "",
    "titulo": "ciudadania_portena 15%",
    "pct": 15,
-   "dias": [
-    2,
-    4
-   ],
+   "dias": [],
    "tope": null,
    "min": null,
    "online": "solo-presencial",
@@ -2375,7 +1567,7 @@
    "super": [
     "coto"
    ],
-   "id": "445",
+   "id": "545",
    "icono": "logo_columbia_1.png",
    "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
@@ -2396,7 +1588,7 @@
    "super": [
     "coto"
    ],
-   "id": "457",
+   "id": "564",
    "icono": "logo_icbc_1.png",
    "descripcion": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
    "observacion": "Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
@@ -2420,20 +1612,21 @@
    "super": [
     "coto"
    ],
-   "id": "482",
-   "icono": "logo_tci.png",
-   "descripcion": "En un pago con tarjetas de crédito TCI",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Martes",
-   "titulo": "tci 20%",
-   "pct": 20,
-   "dias": [
-    2
-   ],
-   "tope": null,
+   "id": "457",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "observacion": "Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "icbc_1 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": {
+    "m": 20000,
+    "p": "compra"
+   },
    "min": null,
    "online": "solo-online",
-   "texto": "En un pago con tarjetas de crédito TCI Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "texto": "PLAN SUELDO En un pago con tarjetas de crédito Visa, Mastercard y Visa débito. Tope de Reintegro de $20.000 por transacción. Aplican exclusiones. Ver legales.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2442,6 +1635,28 @@
     "coto"
    ],
    "id": "456",
+   "icono": "logo_icbc_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
+   "observacion": "Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "icbc_1 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito. Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "563",
    "icono": "logo_icbc_1.png",
    "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Visa débito.",
    "observacion": "Tope de reintegro de $15.000 por transacción. Aplican exclusiones. Ver legales.",
@@ -2465,65 +1680,18 @@
    "super": [
     "coto"
    ],
-   "id": "539",
-   "icono": "Personal_pay.png",
-   "descripcion": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "diasTexto": "Martes",
-   "titulo": "Personal_pay 25%",
-   "pct": 25,
-   "dias": [
-    2
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-online",
-   "texto": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY Sin tope de reintegro. Aplican exclusiones. Ver legal.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "461",
-   "icono": "logo_patagonia2.png",
-   "descripcion": "En un pago con tarjetas crédito y débito Visa",
-   "observacion": "Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Jueves",
-   "titulo": "patagonia2 20%",
-   "pct": 20,
-   "dias": [
-    4
-   ],
-   "tope": {
-    "m": 25000,
-    "p": "compra"
-   },
-   "min": null,
-   "online": "solo-online",
-   "texto": "En un pago con tarjetas crédito y débito Visa Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "465",
-   "icono": "logo_supervielle2.png",
-   "descripcion": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
+   "id": "445",
+   "icono": "logo_columbia_1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard.",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Martes",
-   "titulo": "supervielle2 25%",
-   "pct": 25,
-   "dias": [
-    2
-   ],
+   "diasTexto": "",
+   "titulo": "columbia_1 30%",
+   "pct": 30,
+   "dias": [],
    "tope": null,
    "min": null,
    "online": "solo-online",
-   "texto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
    "url": "https://www.coto.com.ar/descuentos"
   },
   {
@@ -2531,28 +1699,7 @@
    "super": [
     "coto"
    ],
-   "id": "464",
-   "icono": "logo_supervielle2.png",
-   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
-   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "diasTexto": "Martes",
-   "titulo": "supervielle2 20%",
-   "pct": 20,
-   "dias": [
-    2
-   ],
-   "tope": null,
-   "min": null,
-   "online": "solo-online",
-   "texto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
-   "url": "https://www.coto.com.ar/descuentos"
-  },
-  {
-   "fuente": "coto-vigentes",
-   "super": [
-    "coto"
-   ],
-   "id": "440",
+   "id": "549",
    "icono": "logo_ciudad1.png",
    "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
    "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
@@ -2576,7 +1723,275 @@
    "super": [
     "coto"
    ],
+   "id": "440",
+   "icono": "logo_ciudad1.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal",
+   "observacion": "Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+   "diasTexto": "",
+   "titulo": "ciudad1 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": {
+    "m": 30000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa, Mastercard y Cabal Tope de reintegro $30.000. En compras en un pago. Aplica en los productos sin oferta, aplican excluidos, ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "572",
+   "icono": "logo_comunidad.png",
+   "descripcion": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago",
+   "observacion": "Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "diasTexto": "Miercoles",
+   "titulo": "comunidad 15%",
+   "pct": 15,
+   "dias": [
+    3
+   ],
+   "tope": "desconocido",
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago si sos miembro de nuestra Comunidad. Con todos los medios de pago Siendo miembro de Comunidad Coto - Aplican exclusiones. Ver legales - Sin límite de reintegro.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "586",
+   "icono": "Personal_pay.png",
+   "descripcion": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes",
+   "titulo": "Personal_pay 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "482",
+   "icono": "logo_tci.png",
+   "descripcion": "En un pago con tarjetas de crédito TCI",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "tci 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito TCI Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "539",
+   "icono": "Personal_pay.png",
+   "descripcion": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "",
+   "titulo": "Personal_pay 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con Tarjetas prepagas Visa de PERSONAL PAY Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "561",
+   "icono": "logo_patagonia2.png",
+   "descripcion": "En un pago con tarjetas crédito y débito Visa",
+   "observacion": "Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Jueves",
+   "titulo": "patagonia2 20%",
+   "pct": 20,
+   "dias": [
+    4
+   ],
+   "tope": {
+    "m": 25000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas crédito y débito Visa Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "461",
+   "icono": "logo_patagonia2.png",
+   "descripcion": "En un pago con tarjetas crédito y débito Visa",
+   "observacion": "Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "patagonia2 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": {
+    "m": 25000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas crédito y débito Visa Tope de reintegro $25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "585",
+   "icono": "logo_tci.png",
+   "descripcion": "En un pago con tarjetas de crédito TCI",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "diasTexto": "Martes",
+   "titulo": "tci 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito TCI Sin tope de reintegro. Aplican exclusiones. Ver legal.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "465",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "supervielle2 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "464",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "supervielle2 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "570",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "supervielle2 25%",
+   "pct": 25,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "SGTO IDENTITÉ En un pago con tarjetas de crédito Visa y Mastercard. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "569",
+   "icono": "logo_supervielle2.png",
+   "descripcion": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa.",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "diasTexto": "Martes",
+   "titulo": "supervielle2 20%",
+   "pct": 20,
+   "dias": [
+    2
+   ],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Visa y Mastercard, y con tarjetas de débito Visa. Sin tope de reintegro. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
    "id": "449",
+   "icono": "logo_credicoop.png",
+   "descripcion": "En un pago con tarjetas de crédito Cabal y Débito Cabal",
+   "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "diasTexto": "",
+   "titulo": "credicoop 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": null,
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas de crédito Cabal y Débito Cabal Sin tope de reintegro. Aplican exclusiones. Ver legal",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "556",
    "icono": "logo_credicoop.png",
    "descripcion": "En un pago con tarjetas de crédito Cabal y Débito Cabal",
    "observacion": "Sin tope de reintegro. Aplican exclusiones. Ver legal",
@@ -2598,6 +2013,28 @@
     "coto"
    ],
    "id": "447",
+   "icono": "logo_comafi2.png",
+   "descripcion": "En un pago con tarjetas crédito y débito Visa",
+   "observacion": "Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "diasTexto": "",
+   "titulo": "comafi2 35%",
+   "pct": 35,
+   "dias": [],
+   "tope": {
+    "m": 15000,
+    "p": "compra"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjetas crédito y débito Visa Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "554",
    "icono": "logo_comafi2.png",
    "descripcion": "En un pago con tarjetas crédito y débito Visa",
    "observacion": "Cartera general con tope de reintegro $ 15.000 por transacción, para Segmento Unico tope de reintegro $ 25.000 por transacción. Aplican exclusiones. Ver legales.",
@@ -2625,6 +2062,28 @@
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "diasTexto": "",
+   "titulo": "naranjax2 30%",
+   "pct": 30,
+   "dias": [],
+   "tope": {
+    "m": 12000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "581",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $12.000 por semana para clientes adheridos a Plan Épico de NaranjaX",
    "diasTexto": "Martes",
    "titulo": "naranjax2 30%",
    "pct": 30,
@@ -2649,6 +2108,28 @@
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "diasTexto": "",
+   "titulo": "naranjax2 25%",
+   "pct": 25,
+   "dias": [],
+   "tope": {
+    "m": 9500,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "579",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro $ 9.500 por semana para clientes adheridos a Plan Turbo de NaranjaX",
    "diasTexto": "Martes",
    "titulo": "naranjax2 25%",
    "pct": 25,
@@ -2670,6 +2151,28 @@
     "coto"
    ],
    "id": "473",
+   "icono": "logo_naranjax2.png",
+   "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
+   "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "diasTexto": "",
+   "titulo": "naranjax2 20%",
+   "pct": 20,
+   "dias": [],
+   "tope": {
+    "m": 3000,
+    "p": "semana"
+   },
+   "min": null,
+   "online": "solo-online",
+   "texto": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA. Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
+   "url": "https://www.coto.com.ar/descuentos"
+  },
+  {
+   "fuente": "coto-vigentes",
+   "super": [
+    "coto"
+   ],
+   "id": "577",
    "icono": "logo_naranjax2.png",
    "descripcion": "En un pago con tarjeta de crédito Naranja X o tarjeta Débito Naranja X VISA.",
    "observacion": "Tope de reintegro: $3.000 por semana para clientes adheridos a planes de suscripción - Plan inicial",
@@ -3115,7 +2618,7 @@
    "min": 150000,
    "vigencia": null,
    "online": null,
-   "texto": "DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA EL 20 DE NOVIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 25% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) EL DESCUENTO DEL 15% SE EFECTUARÁ SOBRE EL PRECIO ANTERIOR EN LINEAS DE CAJA ABONANDO",
+   "texto": "DESCUENTO VÁLIDO EN LA REPÚBLICA ARGENTINA EL 27 DE NOVIEMBRE DE 2026 VÁLIDO PARA SUCURSALES COTO DE CABA, BUENOS AIRES, NEUQUÉN, MENDOZA, ENTRE RÍOS Y SANTA FE. NO ACUMULABLE CON OTRAS PROMOCIONES VIGENTES. (1) BENEFICIO VÁLIDO EXCLUSIVAMENTE EN LA REPÚBLICA ARGENTINA PARA PAGOS REALIZADOS A TRAVÉS DEL SERVICIO DE PROCESAMIENTO DE PAGOS DE MERCADO PAGO OPERADO POR MERCADOLIBRE S.R.L. (“MERCADO PAGO”) A TRAVÉS DEL ESCANEO DEL CÓDIGO QR CON LA APP DE MERCADO PAGO (LA “APP”), UTILIZANDO TODOS LOS MEDIOS DE PAGO DENTRO DE LA APP. EL BENEFICIO CONSISTE EN UN 25% DE DESCUENTO, SIN TOPE DE REINTEGRO, EN LAS COMPRAS EN TODAS LAS SUCURSALES DE COTO C.I.C.S.A (EL “BENEFICIO”). EL BENEFICIO ESTARÁ A CARGO DE COTO C.I.C.S.A Y SE REALIZARÁ EN LÍNEA DE CAJAS SOBRE EL PRECIO DE CONTADO. INCLUYE ELECTRODOMÉSTICOS, NEUMÁTICOS Y RODADOS. MERCADO PAGO NO ES UNA ENTIDAD FINANCIERA. LOS FONDOS EN CUENTAS DE PAGO NO SON DEPÓSITOS GARANTIZADOS. MERCADOLIBRE S.R.L. CUIT 30-70308853-4, CASEROS 3039, PISO 2º, CABA”. APLICAN EXCLUSIONES. (2) VALIDO EN COMPRAS A PARTIR DE $150.000 PAGANDO CON QR DE MERCADO PAGO. CFTNA: COSTO FINANCIERO TOTAL NOMINAL ANUAL. CFTNA:0%. TASA FIJA NOMINAL Y EFECTIVA ANUAL 0%. VÁLIDO PARA COMPRAS DESDE $150.000 CON LA TARJETA DE CRÉDITO MERCADO PAGO EN UN QR DE MERCADO PAGO. OTORGAMIENTO DE LA TARJETA SUJETO A EVALUACIÓN CREDITICIA. MÁS INFORMACIÓN CONSULTÁ EN MERCADOPAGO.COM.AR/CUENTA. (3) EL DESCUENTO DEL 15% SE EFECTUARÁ SOBRE EL PRECIO ANTERIOR EN LINEAS DE CAJA ABONANDO",
    "url": "https://www.coto.com.ar/terminos-descuentos"
   },
   {
